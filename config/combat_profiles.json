@@ -4,7 +4,7 @@
   "characters": {
     "rin": {
       "scores": {},
-      "proficiency": 2,
+      "proficiency": 3,
       "saveProficiencies": [
         "DEX",
         "INT"
@@ -26,10 +26,10 @@
       "features": {
         "martialArts": true,
         "monkFocus": true,
-        "monkLevel": 3,
+        "monkLevel": 4,
         "martialDie": 6,
         "flurryCount": 2,
-        "deflectAttacks": 3,
+        "deflectAttacks": 4,
         "shadowArts": true,
         "uncannyMetabolism": true,
         "sneakDice": 1,
@@ -40,7 +40,8 @@
         "alert": true
       },
       "senses": {
-        "darkvision": 60
+        "darkvision": 60,
+        "blindsight": 10
       },
       "deathSaves": true,
       "attacks": [
@@ -113,7 +114,7 @@
           "ammoItem": "daggers"
         }
       ],
-      "verified_class_and_level": "Разбойник 1 / Монах 3 (Воин Тени), D&D 2024",
+      "verified_class_and_level": "Разбойник 1 / Монах 4 (Воин Тени), D&D 2024",
       "tokenKey": "heroes.rin"
     }
   },

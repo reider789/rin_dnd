@@ -86,6 +86,8 @@ test("simultaneous blindness and Dodge cancel rather than stacking extra dice", 
   while (e.s.pending) resolve(e);
   const id = "enemy_1";
   Object.assign(e.unit("rin"), { x: 5, y: 3, reaction: 0 });
+  // Model mutual blindness explicitly, even when the current hero has Skulker.
+  e.unit("rin").senses.blindsight = 0;
   Object.assign(e.unit(id), { x: 6, y: 3 });
   e.s.terrain.walls = [];
   e.s.zones = [

@@ -132,6 +132,36 @@
         "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
         "state": "knows"
       }
+    },
+    "K019": {
+      "npc:elira": {
+        "source": "RIN-ESTATE-HALT-OFFICE",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-ESTATE-HALT-OFFICE",
+        "state": "knows"
+      }
+    },
+    "K020": {
+      "npc:elira": {
+        "source": "RIN-ESTATE-HALT-OFFICE",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-ESTATE-HALT-OFFICE",
+        "state": "knows"
+      }
+    },
+    "K022": {
+      "npc:elira": {
+        "source": "RIN-ESTATE-HALT-OFFICE",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-ESTATE-HALT-OFFICE",
+        "state": "knows"
+      }
     }
   },
   "branches": {
@@ -189,12 +219,17 @@
         "npc:elira",
         "npc:oli",
         "npc:corvin",
-        "npc:estate_door_man"
+        "npc:oswin",
+        "npc:loren_halt"
       ],
       "knowledge_ids": [
         "K004",
         "K015",
-        "K016"
+        "K016",
+        "K019",
+        "K020",
+        "K021",
+        "K022"
       ],
       "status": "active",
       "title": "Наследство Веннов"
@@ -212,7 +247,7 @@
     }
   },
   "campaign_id": "rin-veir",
-  "graph_revision": 2,
+  "graph_revision": 3,
   "policy": {
     "do_not_infer_unseen_information": true,
     "knowledge_requires_source": true,
@@ -260,9 +295,9 @@
       "name": "Элира Венн"
     },
     "npc:estate_door_man": {
-      "description": "Около 40 лет, короткая борода; открыл дверь на стук Элиры. Имя и право находиться в доме не установлены.",
+      "description": "Историческая метка мужчины, который открыл дверь; теперь установлен как npc:oswin, не отдельное лицо.",
       "kind": "npc",
-      "name": "Незнакомый мужчина у дома Корвина"
+      "name": "Первоначальная метка Освина Керра"
     },
     "npc:gart": {
       "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
@@ -273,6 +308,11 @@
       "description": "Глава каравана; прибыл в Вейлхольм, сдал чужое имущество, рассчитался с Рином.",
       "kind": "npc",
       "name": "Харрен Досс"
+    },
+    "npc:loren_halt": {
+      "description": "Посредник в имущественных сделках, контора на улице Медников. Подпись и печать на письме Веннам и договоре продажи. Мотивы и полномочия не установлены.",
+      "kind": "npc",
+      "name": "Лорен Хальт"
     },
     "npc:mara": {
       "description": "Лекарка Серого Брода.",
@@ -285,7 +325,7 @@
       "name": "Оли"
     },
     "npc:oswin": {
-      "description": "Имя из подготовки к возможной линии наследства; Рину пока неизвестно.",
+      "description": "Мужчина около 40 лет, короткая борода; утверждает, что купил дом Корвина через Лорена Хальта за 240 зм; пришёл в контору с документами. Юридическое право не установлено.",
       "kind": "npc",
       "name": "Освин Керр"
     },

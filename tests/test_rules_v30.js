@@ -10,6 +10,16 @@ const runtime = JSON.parse(
 );
 function battle(extra = {}) {
   const r = structuredClone(runtime);
+  // Fixed level-4 regression fixture: keep exact dice expectations independent
+  // of advancement in the live campaign. Tests of the actual profile are separate.
+  const rin = r.characters.rin;
+  Object.assign(rin.combat_profile.scores, { DEX: 17 });
+  Object.assign(rin.combat_profile, { proficiency: 2, ac: 16 });
+  Object.assign(rin.combat_profile.features, { monkLevel: 3, deflectAttacks: 3 });
+  delete rin.combat_profile.senses.blindsight;
+  rin.resources.hp = { current: 31, max: 31 };
+  rin.resources.focus = { current: 3, max: 3 };
+  rin.resources.luck = { current: 2, max: 2 };
   r.characters.rin.resources.unusual_metabolism.current = 0;
   r.characters.rin.resources.focus.current = 3;
   const scene = {
@@ -778,4 +788,25 @@ test("observations forget a visible fallen target without learning an unseen def
   e.removeStatus("rin", "invisible");
   ai.observe(id);
   assert.equal(e.s.memory[id].rin, undefined);
+});
+
+// The earned level is a live profile, not a modification of the baseline fixture.
+test("canonical monk 4 profile passes adapter and retains earned blindsight", () => {
+  const rin = runtime.characters.rin;
+  if (!rin.class_and_level.includes("Монах 4")) return;
+  const e = new E(A.create(runtime, {
+    name: "Проверка актуального профиля", battle_id: "rin-level5-profile",
+    kind: "training", walls: [], rubble: [],
+    heroes: { rin: { cell: "B4", initiative: 20 } },
+    enemies: [{ name: "Боец", cell: "C4", hp: 100, ac: 12, initiative: 10,
+      attack: { bonus: 3, count: 1, die: 6, flat: 1, range: 5 } }]
+  }, 1234));
+  const hero=e.unit("rin");
+  assert.equal(hero.proficiency, 3);
+  assert.equal(hero.stats.DEX, 4);
+  assert.equal(hero.ac, 17);
+  assert.equal(hero.features.monkLevel, 4);
+  assert.equal(hero.features.deflectAttacks, 4);
+  assert.equal(hero.senses.blindsight, 10);
+  assert.equal(e.attackSpec("rin", "shortsword").bonus, 7);
 });

@@ -17,7 +17,7 @@ report['inventory_before']={'rin':{'daggers':4,'arrows':20}};report['inventory_a
 tx=prepare(report,state);next_state=build_result(state,tx)
 assert next_state['characters']['rin']['resources']['arrows']['current']==18
 assert next_state['characters']['rin']['inventory_catalog']['arrows']['quantity']==18
-assert next_state['characters']['rin']['resources']['hp']['current']==27
+assert next_state['characters']['rin']['resources']['hp']['current']==before['hp']['current']-4
 assert next_state['characters']['rin']['inventory_catalog']['daggers']['quantity']==3
 assert next_state['world']['timekeeping']['elapsed_seconds_from_anchor']==state['world']['timekeeping']['elapsed_seconds_from_anchor']+18
 assert build_result(next_state,prepare(report,next_state))==next_state
@@ -27,7 +27,7 @@ for changed in ('training','stale','hash','tampered','same_id_changed'):
     if changed=='stale':r['source_revision']+=1
     if changed=='hash':r['source_state_sha256']='0'*64
     if changed=='tampered':r['after']['rin']['focus']['current']=99
-    if changed=='same_id_changed':r['after']['rin']['hp']['current']=26;s=next_state
+    if changed=='same_id_changed':r['after']['rin']['hp']['current']=after['hp']['current']-1;s=next_state
     try:prepare(r,s)
     except (ValueError,CampaignError):pass
     else:raise AssertionError(changed)

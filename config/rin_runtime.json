@@ -4,15 +4,15 @@
   "campaign_id": "rin-veir",
   "title": "Рин Вейр",
   "source": "state/_campaign-state.json",
-  "source_state_revision": 2,
-  "source_clock": 86400,
-  "source_state_sha256": "5e36168e5332e41d40c6e854045b73696fe9f27902ad8fa9b5aad26236c76be1",
+  "source_state_revision": 4,
+  "source_clock": 87300,
+  "source_state_sha256": "81cf2f68324a821dce91ed814469763a7e9a48de0a18c61d67f66bb6775671f7",
   "is_canonical": false,
   "characters": {
     "rin": {
       "name": "Рин Вейр",
-      "class_and_level": "Разбойник 1 / Монах 3 (Воин Тени), D&D 2024",
-      "ac_description": "16",
+      "class_and_level": "Разбойник 1 / Монах 4 (Воин Тени), D&D 2024",
+      "ac_description": "17",
       "speed": "40 фт",
       "resources": {
         "arrows": {
@@ -20,20 +20,20 @@
           "max": 20
         },
         "focus": {
-          "current": 3,
-          "max": 3
+          "current": 4,
+          "max": 4
         },
         "heroic": {
           "current": 1,
           "max": 1
         },
         "hp": {
-          "current": 31,
-          "max": 31
+          "current": 38,
+          "max": 38
         },
         "luck": {
-          "current": 2,
-          "max": 2
+          "current": 3,
+          "max": 3
         },
         "personal_money_cp": 19489,
         "unusual_metabolism": {
@@ -353,13 +353,13 @@
       "combat_profile": {
         "scores": {
           "STR": 8,
-          "DEX": 17,
+          "DEX": 18,
           "CON": 14,
           "INT": 8,
           "WIS": 16,
           "CHA": 10
         },
-        "proficiency": 2,
+        "proficiency": 3,
         "saveProficiencies": [
           "DEX",
           "INT"
@@ -381,10 +381,10 @@
         "features": {
           "martialArts": true,
           "monkFocus": true,
-          "monkLevel": 3,
+          "monkLevel": 4,
           "martialDie": 6,
           "flurryCount": 2,
-          "deflectAttacks": 3,
+          "deflectAttacks": 4,
           "shadowArts": true,
           "uncannyMetabolism": true,
           "sneakDice": 1,
@@ -395,7 +395,8 @@
           "alert": true
         },
         "senses": {
-          "darkvision": 60
+          "darkvision": 60,
+          "blindsight": 10
         },
         "deathSaves": true,
         "attacks": [
@@ -468,19 +469,19 @@
             "ammoItem": "daggers"
           }
         ],
-        "verified_class_and_level": "Разбойник 1 / Монах 3 (Воин Тени), D&D 2024",
+        "verified_class_and_level": "Разбойник 1 / Монах 4 (Воин Тени), D&D 2024",
         "tokenKey": "heroes.rin",
-        "ac": 16,
+        "ac": 17,
         "speed": 40
       },
       "skills_attacks_spells": [
         {
           "name": "«Черта», короткий меч",
-          "description": "+5 к попаданию · 1к6+3 · Vex"
+          "description": "+7 к попаданию · 1к6+4 · Vex"
         },
         {
           "name": "Безоружный удар",
-          "description": "+5 к попаданию · 1к6+3"
+          "description": "+7 к попаданию · 1к6+4"
         },
         {
           "name": "Скрытая атака",
@@ -493,6 +494,26 @@
         {
           "name": "Шквал ударов",
           "description": "1 фокус, две безоружные атаки"
+        },
+        {
+          "name": "Отражение атак",
+          "description": "Реакция · 1к10+8 уменьшение применимого урона"
+        },
+        {
+          "name": "Замедленное падение (Slow Fall)",
+          "description": "Реакция · Снижает урон от падения на 20 (5 × уровень монаха 4)"
+        },
+        {
+          "name": "Скрытник (Skulker)",
+          "description": "Слепое зрение 10 фт; преимущество при Засаде в бою; промах из скрытности не раскрывает местоположение"
+        },
+        {
+          "name": "Кинжал (оружие монаха)",
+          "description": "+7 к попаданию · 1к6+4 · Nick"
+        },
+        {
+          "name": "Короткий лук",
+          "description": "+7 к попаданию · 1к6+4"
         }
       ]
     }
