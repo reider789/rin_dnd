@@ -1,103 +1,76 @@
 {
-  "schema_version": 2,
-  "state_revision": 1,
+  "applied_events": {
+    "RIN-BASELINE-2026-10-16": {
+      "kind": "initialization",
+      "revision": 1,
+      "source": "played scenes + Rin master sheet"
+    },
+    "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR": {
+      "payload_sha256": "d98e6e1cfb6d9b857ecd761e592707f6f1ed5b4bf71c50dbb7a857f40e6a64d1",
+      "revision": 2
+    }
+  },
+  "beliefs": {},
   "campaign": {
     "id": "rin-veir",
     "title": "Рин Вейр"
   },
-  "party": {
-    "members": [
-      "rin"
-    ],
-    "location": "Лесная дорога к Вейлхольму"
-  },
   "characters": {
     "rin": {
-      "name": "Рин Вейр",
-      "role": "персонаж игрока, путешественник",
-      "location": "Лесная дорога, третий фургон каравана",
-      "state": "Невредим; вечером после отражённой засады; разговор с Элирой и Оли",
-      "goal": "Направиться в Вейлхольм; разобраться с Изнанкой и документами монастыря",
-      "resources": {
-        "hp": {
-          "current": 31,
-          "max": 31
-        },
-        "focus": {
-          "current": 0,
-          "max": 3
-        },
-        "arrows": {
-          "current": 20,
-          "max": 20
-        },
-        "luck": {
-          "current": 2,
-          "max": 2
-        },
-        "heroic": {
-          "current": 1,
-          "max": 1
-        },
-        "personal_money_cp": 18289,
-        "unusual_metabolism": {
-          "current": 1,
-          "max": 1
-        }
-      },
       "character_sheet": {
-        "class_and_level": "Разбойник 1 / Монах 3 (Воин Тени), D&D 2024",
-        "armor_class": "16",
-        "speed": "40 фт",
         "abilities": {
-          "СИЛ": "8 (-1)",
-          "ЛОВ": "17 (+3)",
-          "ТЕЛ": "14 (+2)",
           "ИНТ": "8 (-1)",
+          "ЛОВ": "17 (+3)",
           "МДР": "16 (+3)",
+          "СИЛ": "8 (-1)",
+          "ТЕЛ": "14 (+2)",
           "ХАР": "10 (+0)"
         },
+        "armor_class": "16",
+        "class_and_level": "Разбойник 1 / Монах 3 (Воин Тени), D&D 2024",
         "combat_reference": [
           {
-            "source_row": 1,
             "cells": [
               "«Черта», короткий меч",
               "+5 к попаданию",
               "1к6+3",
               "Vex"
-            ]
+            ],
+            "source_row": 1
           },
           {
-            "source_row": 2,
             "cells": [
               "Безоружный удар",
               "+5 к попаданию",
               "1к6+3"
-            ]
+            ],
+            "source_row": 2
           },
           {
-            "source_row": 3,
             "cells": [
               "Скрытая атака",
               "1к6 один раз за ход при выполнении условий"
-            ]
+            ],
+            "source_row": 3
           },
           {
-            "source_row": 4,
             "cells": [
               "Тьма Воина Тени",
               "1 фокус, действие, 15 фт радиус, 60 фт дальность, концентрация до 10 минут; видит внутри своей Тьмы"
-            ]
+            ],
+            "source_row": 4
           },
           {
-            "source_row": 5,
             "cells": [
               "Шквал ударов",
               "1 фокус, две безоружные атаки"
-            ]
+            ],
+            "source_row": 5
           }
-        ]
+        ],
+        "speed": "40 фт"
       },
+      "goal": "Проверить, всё ли в порядке у Элиры и Оли; затем решить, куда двигаться. Расследование Изнанки и встреча с Сайреном остаются открытыми.",
       "inventory": [
         "cherta",
         "daggers",
@@ -135,297 +108,305 @@
         "bandit_pouches"
       ],
       "inventory_catalog": {
-        "cherta": {
-          "name": "«Черта» (короткий меч)",
-          "quantity": 1,
-          "description": "Основное оружие, Vex",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "daggers": {
-          "name": "Кинжалы",
-          "quantity": 4,
-          "description": "Один может применять Nick",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "shortbow": {
-          "name": "Короткий лук",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
         "arrows": {
-          "name": "Стрелы",
-          "quantity": 20,
           "description": "В рабочем колчане; не смешивать с найденными до перекладки",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "quiver": {
-          "name": "Колчан",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "thieves_tools": {
-          "name": "Воровские инструменты",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "burglars_pack": {
-          "name": "Набор взломщика",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "pouches": {
-          "name": "Поясные сумки",
-          "quantity": 2,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "clothes": {
-          "name": "Дорожная одежда и серое пальто",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "bedroll": {
-          "name": "Постельные принадлежности",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "game_set": {
-          "name": "Игровой набор",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "monastery_documents": {
-          "name": "Документы Последнего Света",
-          "quantity": 1,
-          "description": "Похищены при уходе; часть содержания неизвестна",
-          "status": "скрыто при себе",
-          "origin": "канон кампании"
-        },
-        "edric_letter": {
-          "name": "Письмо Эдрика для Сайрена",
-          "quantity": 1,
-          "description": "Прочитано вместе с Сайреном",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "edric_plate": {
-          "name": "Контактная пластинка Эдрика",
-          "quantity": 1,
-          "description": "Контакт Остен Рей, пароль о книге без последней страницы",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "circle_vii": {
-          "name": "Жетон VII",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "circle_orders": {
-          "name": "Записка с приказом Разомкнутого Круга",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "horse": {
-          "name": "Верховая лошадь",
-          "quantity": 1,
-          "description": "Оставлена в Сером Броде на конюшне; местоположение подлежит сверке",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании"
-        },
-        "saddle": {
-          "name": "Верховое седло",
-          "quantity": 1,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании"
-        },
-        "saddlebags": {
-          "name": "Седельные сумки",
-          "quantity": 1,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании"
-        },
-        "food_wraps": {
-          "name": "Сухие дорожные свёртки",
-          "quantity": 2,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании"
-        },
-        "rope": {
-          "name": "Тонкая верёвка",
-          "quantity": 1,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании"
-        },
-        "blank_tokens": {
-          "name": "Жетоны без номера",
-          "quantity": 3,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании"
-        },
-        "route_map": {
-          "name": "Карта Серый Брод — Вейлхольм",
-          "quantity": 1,
-          "description": "Отмечена старая обсерватория и «VII — активен»",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "circle_notebook": {
-          "name": "Записная книжка Разомкнутого Круга",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "sealed_cylinder": {
-          "name": "Запечатанный металлический цилиндр",
-          "quantity": 1,
-          "description": "Не вскрыт",
-          "status": "при себе",
-          "origin": "канон кампании"
-        },
-        "unclear_flasks": {
-          "name": "Флаконы мутной жидкости",
-          "quantity": 3,
-          "description": "2 у Мары; 1 в седельной сумке",
-          "status": "частично у Мары",
-          "origin": "канон кампании"
-        },
-        "needle_case": {
-          "name": "Футляр с тремя иглами",
-          "quantity": 1,
-          "description": "Возможно опасное содержимое",
-          "status": "у Мары",
-          "origin": "канон кампании"
-        },
-        "thin_pick": {
-          "name": "Тонкая металлическая отмычка",
-          "quantity": 1,
-          "description": "Найдена у Лорена",
-          "status": "у Мары",
-          "origin": "канон кампании"
-        },
-        "bandit_sabers": {
-          "name": "Трофейные сабли",
-          "quantity": 3,
-          "description": "С пяти дорожных разбойников",
-          "status": "караванная повозка",
-          "origin": "засада на дороге"
-        },
-        "bandit_bows": {
-          "name": "Трофейные короткие луки",
-          "quantity": 2,
-          "description": "С дорожных разбойников",
-          "status": "караванная повозка",
-          "origin": "засада на дороге"
+          "name": "Стрелы",
+          "origin": "канон кампании",
+          "quantity": 20,
+          "status": "при себе"
         },
         "bandit_armors": {
-          "name": "Поношенные кожаные доспехи",
-          "quantity": 5,
           "description": "С дорожных разбойников",
-          "status": "караванная повозка",
-          "origin": "засада на дороге"
+          "name": "Поношенные кожаные доспехи",
+          "origin": "засада на дороге",
+          "quantity": 5,
+          "status": "караванная повозка"
         },
         "bandit_arrows": {
-          "name": "Трофейные стрелы",
-          "quantity": 32,
           "description": "Ещё не зачислены в личный колчан",
-          "status": "караванная повозка",
-          "origin": "засада на дороге"
+          "name": "Трофейные стрелы",
+          "origin": "засада на дороге",
+          "quantity": 32,
+          "status": "караванная повозка"
         },
-        "bandit_quivers": {
-          "name": "Трофейные колчаны",
-          "quantity": 2,
+        "bandit_bows": {
           "description": "С дорожных разбойников",
-          "status": "караванная повозка",
-          "origin": "засада на дороге"
+          "name": "Трофейные короткие луки",
+          "origin": "засада на дороге",
+          "quantity": 2,
+          "status": "караванная повозка"
         },
         "bandit_pouches": {
-          "name": "Трофейные кошели",
-          "quantity": 5,
           "description": "Монеты учтены в личном кошельке",
-          "status": "караванная повозка",
-          "origin": "засада на дороге"
+          "name": "Трофейные кошели",
+          "origin": "засада на дороге",
+          "quantity": 5,
+          "status": "караванная повозка"
+        },
+        "bandit_quivers": {
+          "description": "С дорожных разбойников",
+          "name": "Трофейные колчаны",
+          "origin": "засада на дороге",
+          "quantity": 2,
+          "status": "караванная повозка"
+        },
+        "bandit_sabers": {
+          "description": "С пяти дорожных разбойников",
+          "name": "Трофейные сабли",
+          "origin": "засада на дороге",
+          "quantity": 3,
+          "status": "караванная повозка"
+        },
+        "bedroll": {
+          "description": "",
+          "name": "Постельные принадлежности",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "blank_tokens": {
+          "description": "На лошади",
+          "name": "Жетоны без номера",
+          "origin": "канон кампании",
+          "quantity": 3,
+          "status": "конюшня Серого Брода"
+        },
+        "burglars_pack": {
+          "description": "",
+          "name": "Набор взломщика",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "cherta": {
+          "description": "Основное оружие, Vex",
+          "name": "«Черта» (короткий меч)",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "circle_notebook": {
+          "description": "",
+          "name": "Записная книжка Разомкнутого Круга",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "circle_orders": {
+          "description": "",
+          "name": "Записка с приказом Разомкнутого Круга",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "circle_vii": {
+          "description": "",
+          "name": "Жетон VII",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "clothes": {
+          "description": "",
+          "name": "Дорожная одежда и серое пальто",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "daggers": {
+          "description": "Один может применять Nick",
+          "name": "Кинжалы",
+          "origin": "канон кампании",
+          "quantity": 4,
+          "status": "при себе"
+        },
+        "edric_letter": {
+          "description": "Прочитано вместе с Сайреном",
+          "name": "Письмо Эдрика для Сайрена",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "edric_plate": {
+          "description": "Контакт Остен Рей, пароль о книге без последней страницы",
+          "name": "Контактная пластинка Эдрика",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "food_wraps": {
+          "description": "На лошади",
+          "name": "Сухие дорожные свёртки",
+          "origin": "канон кампании",
+          "quantity": 2,
+          "status": "конюшня Серого Брода"
+        },
+        "game_set": {
+          "description": "",
+          "name": "Игровой набор",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "horse": {
+          "description": "Оставлена в Сером Броде на конюшне; местоположение подлежит сверке",
+          "name": "Верховая лошадь",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода"
+        },
+        "monastery_documents": {
+          "description": "Похищены при уходе; часть содержания неизвестна",
+          "name": "Документы Последнего Света",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "скрыто при себе"
+        },
+        "needle_case": {
+          "description": "Возможно опасное содержимое",
+          "name": "Футляр с тремя иглами",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "у Мары"
+        },
+        "pouches": {
+          "description": "",
+          "name": "Поясные сумки",
+          "origin": "канон кампании",
+          "quantity": 2,
+          "status": "при себе"
+        },
+        "quiver": {
+          "description": "",
+          "name": "Колчан",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "rope": {
+          "description": "На лошади",
+          "name": "Тонкая верёвка",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода"
+        },
+        "route_map": {
+          "description": "Отмечена старая обсерватория и «VII — активен»",
+          "name": "Карта Серый Брод — Вейлхольм",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "saddle": {
+          "description": "На лошади",
+          "name": "Верховое седло",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода"
+        },
+        "saddlebags": {
+          "description": "На лошади",
+          "name": "Седельные сумки",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода"
+        },
+        "sealed_cylinder": {
+          "description": "Не вскрыт",
+          "name": "Запечатанный металлический цилиндр",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "shortbow": {
+          "description": "",
+          "name": "Короткий лук",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "thieves_tools": {
+          "description": "",
+          "name": "Воровские инструменты",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе"
+        },
+        "thin_pick": {
+          "description": "Найдена у Лорена",
+          "name": "Тонкая металлическая отмычка",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "у Мары"
+        },
+        "unclear_flasks": {
+          "description": "2 у Мары; 1 в седельной сумке",
+          "name": "Флаконы мутной жидкости",
+          "origin": "канон кампании",
+          "quantity": 3,
+          "status": "частично у Мары"
         }
       },
+      "location": "Вейлхольм, старый квартал, у входа в дом Корвина",
+      "name": "Рин Вейр",
+      "relationships": {},
+      "resources": {
+        "arrows": {
+          "current": 20,
+          "max": 20
+        },
+        "focus": {
+          "current": 3,
+          "max": 3
+        },
+        "heroic": {
+          "current": 1,
+          "max": 1
+        },
+        "hp": {
+          "current": 31,
+          "max": 31
+        },
+        "luck": {
+          "current": 2,
+          "max": 2
+        },
+        "personal_money_cp": 19489,
+        "unusual_metabolism": {
+          "current": 1,
+          "max": 1
+        }
+      },
+      "role": "персонаж игрока, путешественник",
       "source_coverage": {
         "inventory": {
-          "status": "partial",
-          "source_key": "master_sheet_and_roadside_inventory"
+          "source_key": "master_sheet_and_roadside_inventory",
+          "status": "partial"
         },
         "sheet": {
-          "status": "partial",
-          "source_key": "rin_veir_master_and_played_scenes"
+          "source_key": "rin_veir_master_and_played_scenes",
+          "status": "partial"
         }
       },
-      "relationships": {}
+      "state": "После длительного отдыха, невредим; караванный контракт завершён; с Элирой и Оли у предполагаемого наследного дома."
     }
   },
-  "world": {
-    "current_region": "Тракт между Серым Бродом и Вейлхольмом",
-    "current_scene": "Третья повозка каравана. Рин беседует с Элирой и Оли после засады, вечер второго дня пути.",
-    "date_label": "Вечер второго дня пути (календарная дата мира не установлена)",
-    "time_label": "Поздний вечер после засады",
-    "timekeeping": {
-      "anchor_event": "RIN-CARAVAN-AFTER-AMBUSH-BASELINE",
-      "anchor_label": "Сцена у третьей повозки после засады",
-      "elapsed_seconds_from_anchor": 0,
-      "elapsed_hours_from_anchor": 0,
-      "elapsed_full_days_from_anchor": 0,
-      "policy": "Время от этой сцены; прошлые дни не домысливать. Только advance_time."
+  "commit_history": [
+    {
+      "event_id": "RIN-BASELINE-2026-10-16",
+      "revision": 1,
+      "summary": "Инициализация состояния кампании Рина на основании сыгранного."
     },
-    "scene_participants": [
-      "rin",
-      "npc:elira",
-      "npc:oli",
-      "npc:bran",
-      "npc:harren"
-    ],
-    "scene_knowledge_branches": [
-      "BR-CARAVAN",
-      "BR-INHERITANCE"
-    ],
-    "scene_knowledge_notice": "Секреты GM доступны в репозитории с маркировкой [СПОЙЛЕРЫ], но не знания Рина.",
-    "travel_event": {
-      "kind": "ambush_resolved",
-      "status": "resolved",
-      "destination": "Вейлхольм",
-      "caravan_wagons": 4,
-      "captives": [
-        "npc:tessan",
-        "npc:gart"
-      ],
-      "recovered_goods": "pending_owner_identification"
+    {
+      "event_id": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "revision": 2,
+      "summary": "Сыгранное завершение караванного пути: Рин ответил Оли и похвалил его, ночевал с караваном (длительный отдых), позавтракал с Веннами и согласился на условное приглашение в дом; караван объехал повреждённый мост через брод, прибыл в Вейлхольм, передал пленников и чужие товары городской страже; Харрен выплатил 12 зм; Рин сопроводил Элиру и Оли к предполагаемому дому Корвина. Мужчина открыл дверь и задал вопрос: «— Добрый вечер. Вам кого?» Время примерно сутки от предыдущей опоры, точные часы не установлены."
     }
-  },
+  ],
+  "event_unique_keys": {},
   "knowledge": {
     "K001": {
+      "branch": "monastery",
       "fact": "Рин покинул Монастырь Последнего Света после отказа убить чиновника; забрал документы.",
       "known_by": [
         "rin"
@@ -433,10 +414,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "public",
-      "branch": "monastery"
+      "visibility": "public"
     },
     "K002": {
+      "branch": "circle",
       "fact": "Сайрен и Рин исследуют связь документов, Изнанки и Разомкнутого Круга.",
       "known_by": [
         "rin"
@@ -444,10 +425,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "circle"
+      "visibility": "party"
     },
     "K003": {
+      "branch": "circle",
       "fact": "Эдрик был ранен; Рин передал его на попечение Мары в Сером Броде.",
       "known_by": [
         "rin"
@@ -455,10 +436,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "circle"
+      "visibility": "party"
     },
     "K004": {
+      "branch": "inheritance",
       "fact": "Элира и Оли едут в Вейлхольм, где надеются получить дом в наследство от покойного Корвина Венна.",
       "known_by": [
         "rin"
@@ -466,10 +447,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "inheritance"
+      "visibility": "party"
     },
     "K005": {
+      "branch": "caravan",
       "fact": "Рин оплатил перевозку Элиры и Оли — 3 золотых.",
       "known_by": [
         "rin"
@@ -477,10 +458,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "caravan"
+      "visibility": "party"
     },
     "K006": {
+      "branch": "caravan",
       "fact": "Караван подвергся нападению пяти разбойников; Тессан и Гарт захвачены живыми.",
       "known_by": [
         "rin"
@@ -488,21 +469,26 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "caravan"
+      "visibility": "party"
     },
     "K007": {
+      "branch": "caravan",
       "fact": "Из лагеря разбойников возвращён чужой товар и деньги 20 зм 9 см 9 мм; вещи везут для поиска владельцев.",
       "known_by": [
         "rin"
       ],
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
-      "temporal_status": "current",
-      "visibility": "party",
-      "branch": "caravan"
+      "superseded_by": [
+        "K013"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Уже сыгранная передача товаров и монет по описи городской страже",
+      "valid_to_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "visibility": "party"
     },
     "K008": {
+      "branch": "circle",
       "fact": "Сайрен планировал встречу с Рином в трактире «Медный колокол» в Вейлхольме по условленному знаку.",
       "known_by": [
         "rin"
@@ -510,10 +496,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "circle"
+      "visibility": "party"
     },
     "K009": {
+      "branch": "caravan",
       "fact": "Рин объяснил Оли способ справляться со страхом: разрешить себе бояться пять ударов сердца, затем действовать.",
       "known_by": [
         "rin"
@@ -521,10 +507,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "caravan"
+      "visibility": "party"
     },
     "K010": {
+      "branch": "caravan",
       "fact": "Элира и Оли остались в повозке во время нападения; Оли выполнил обещание не выходить.",
       "known_by": [
         "rin"
@@ -532,10 +518,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "caravan"
+      "visibility": "party"
     },
     "K011": {
+      "branch": "caravan",
       "fact": "На тканях из разбойничьего лагеря есть торговая метка Мартена Лосса; владелец пока не установлен.",
       "known_by": [
         "rin"
@@ -543,10 +529,10 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "caravan"
+      "visibility": "party"
     },
     "K012": {
+      "branch": "circle",
       "fact": "Два флакона мутной жидкости и футляр с иглами оставлены у Мары; состав не установлен.",
       "known_by": [
         "rin"
@@ -554,392 +540,396 @@
       "source_event": "RIN-BASELINE-2026-10-16",
       "status": "canonical",
       "temporal_status": "current",
-      "visibility": "party",
-      "branch": "circle"
+      "visibility": "party"
+    },
+    "K013": {
+      "fact": "Тессан и Гарт переданы городской страже Вейлхольма; все найденные у разбойников чужие товары и 20 зм 9 см 9 мм переданы отдельно по описи. Возврат владельцам ещё не подтверждён; возможное вознаграждение от города не установлено.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K014": {
+      "fact": "Харрен Досс выплатил Рину 6 зм за три дня караванной охраны и 6 зм дополнительной награды за защиту. Контракт завершён, личные трофеи остались у Рина.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K015": {
+      "fact": "Элира предложила Рину остановиться в доме, если наследство подтвердится и найдётся свободная комната. Рин с радостью согласился на предложение при этих условиях.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K016": {
+      "fact": "Вечером третьего дня пути Рин, Элира и Оли дошли до предполагаемого наследного двухэтажного дома Корвина в старом квартале Вейлхольма. Внутри горит свет, из трубы идёт дым; на стук Элиры дверь открыл незнакомый мужчина около сорока лет. Личность и основания его присутствия неизвестны.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K017": {
+      "fact": "Стражник у ворот записал Рина Вейра свидетелем, адрес не указан; рекомендовал «Медный колокол» в южном квартале и «Старую липу» возле торговой площади.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K018": {
+      "fact": "Рин рассказал Оли, что научился справляться со страхом в монастыре, сам боится первые пять секунд и действует несмотря на страх. Похвалил за то, что остался рядом с сестрой.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
     },
     "K900": {
       "fact": "Согласно предварительной подготовке, дом Корвина мог быть занят Освином Керром, а Тавин мог оказаться удерживаемым. Это НЕ установленный сыгранный факт.",
+      "hidden_from_party": true,
       "known_by": [],
       "source_event": "GM-PREP-UNPLAYED",
+      "spoiler": true,
       "status": "candidate",
       "temporal_status": "current",
-      "visibility": "gm",
-      "hidden_from_party": true,
-      "spoiler": true
+      "visibility": "gm"
     }
   },
   "knowledge_graph": {
-    "schema_version": 1,
-    "campaign_id": "rin-veir",
-    "graph_revision": 1,
-    "policy": {
-      "do_not_infer_unseen_information": true,
-      "knowledge_requires_source": true,
-      "relationships_do_not_grant_knowledge": true
-    },
-    "principals": {
-      "npc:sayren": {
-        "kind": "npc",
-        "name": "Сайрен",
-        "description": "Уже направляется отдельно в Вейлхольм; условлена встреча в «Медном колоколе»."
+    "awareness": {
+      "K001": {},
+      "K002": {
+        "npc:sayren": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:elira": {
-        "kind": "npc",
-        "name": "Элира Венн",
-        "description": "19 лет, сестра Оли. Едет в Вейлхольм разбираться с наследством."
+      "K003": {
+        "npc:edric": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:mara": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:sayren": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:oli": {
-        "kind": "npc",
-        "name": "Оли",
-        "description": "7 лет, брат Элиры; напуган засадой, учится справляться со страхом."
+      "K004": {
+        "npc:elira": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:harren": {
-        "kind": "npc",
-        "name": "Харрен Досс",
-        "description": "Глава каравана; отвечает за груз и безопасность."
+      "K005": {
+        "npc:elira": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:bran": {
-        "kind": "npc",
-        "name": "Бран",
-        "description": "Возница каравана."
+      "K006": {
+        "npc:gart": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:harren": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:tessan": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:tessan": {
-        "kind": "npc",
-        "name": "Тессан",
-        "description": "Разбойник, взят живым; пленник каравана."
+      "K007": {
+        "npc:harren": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:gart": {
-        "kind": "npc",
-        "name": "Гарт",
-        "description": "Разбойник, взят живым; ушиблен, способен ходить."
+      "K008": {
+        "npc:sayren": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:edric": {
-        "kind": "npc",
-        "name": "Эдрик Маррен",
-        "description": "Раненый человек, оставлен под присмотром Мары в Сером Броде."
+      "K009": {
+        "npc:elira": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:mara": {
-        "kind": "npc",
-        "name": "Мара Элден",
-        "description": "Лекарка Серого Брода."
+      "K010": {
+        "npc:elira": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:doren": {
-        "kind": "npc",
-        "name": "Дорен Касс",
-        "description": "Человек, преследовавший Рина; состоялся разговор."
+      "K011": {
+        "npc:harren": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:corvin": {
-        "kind": "npc",
-        "name": "Корвин Венн",
-        "description": "Покойный дядя Элиры, оставил ей наследство в Вейлхольме."
+      "K012": {
+        "npc:mara": {
+          "source": "RIN-BASELINE-2026-10-16",
+          "state": "knows"
+        }
       },
-      "npc:oswin": {
-        "kind": "npc",
-        "name": "Освин Керр",
-        "description": "Имя из подготовки к возможной линии наследства; Рину пока неизвестно."
+      "K013": {
+        "npc:harren": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        }
       },
-      "npc:tavin": {
-        "kind": "npc",
-        "name": "Тавин",
-        "description": "Имя из подготовки к возможной линии наследства; Рину пока неизвестно."
+      "K014": {
+        "npc:harren": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        }
       },
-      "group:circle": {
-        "kind": "group",
-        "name": "Разомкнутый Круг",
-        "description": "Фракция, связанная с событиями Серого Брода."
+      "K015": {
+        "npc:elira": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        }
       },
-      "group:monastery": {
-        "kind": "group",
-        "name": "Монастырь Последнего Света",
-        "description": "Орден, воспитавший Рина; причины задания не раскрыты."
+      "K016": {
+        "npc:elira": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        }
       },
-      "group:caravan": {
-        "kind": "group",
-        "name": "Караван Харрена",
-        "description": "Четыре повозки и охрана; едет в Вейлхольм."
+      "K018": {
+        "npc:oli": {
+          "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+          "state": "knows"
+        }
       }
     },
     "branches": {
-      "BR-MONASTERY": {
-        "title": "Последний Свет и исчезнувшие мотивы",
-        "status": "active",
-        "knowledge_ids": [
-          "K001"
-        ],
-        "key_principals": [
-          "rin",
-          "group:monastery"
-        ]
-      },
-      "BR-CIRCLE": {
-        "title": "Разомкнутый Круг и Изнанка",
-        "status": "active",
-        "knowledge_ids": [
-          "K002",
-          "K003",
-          "K008",
-          "K012"
-        ],
-        "key_principals": [
-          "rin",
-          "npc:sayren",
-          "group:circle"
-        ]
-      },
       "BR-CARAVAN": {
-        "title": "Засада и дорога в Вейлхольм",
-        "status": "active",
+        "key_principals": [
+          "rin",
+          "npc:harren",
+          "npc:elira",
+          "npc:oli"
+        ],
         "knowledge_ids": [
           "K005",
           "K006",
           "K007",
           "K009",
           "K010",
-          "K011"
+          "K011",
+          "K013",
+          "K014",
+          "K017",
+          "K018"
         ],
+        "status": "active",
+        "title": "Засада и дорога в Вейлхольм"
+      },
+      "BR-CIRCLE": {
         "key_principals": [
           "rin",
-          "npc:harren",
-          "npc:elira",
-          "npc:oli"
-        ]
+          "npc:sayren",
+          "group:circle"
+        ],
+        "knowledge_ids": [
+          "K002",
+          "K003",
+          "K008",
+          "K012"
+        ],
+        "status": "active",
+        "title": "Разомкнутый Круг и Изнанка"
+      },
+      "BR-GM-ESTATE": {
+        "key_principals": [
+          "npc:oswin",
+          "npc:tavin"
+        ],
+        "knowledge_ids": [
+          "K900"
+        ],
+        "status": "dormant",
+        "title": "[СПОЙЛЕРЫ GM] Подготовка линии дома Корвина"
       },
       "BR-INHERITANCE": {
-        "title": "Наследство Веннов",
-        "status": "active",
-        "knowledge_ids": [
-          "K004"
-        ],
         "key_principals": [
           "rin",
           "npc:elira",
           "npc:oli",
-          "npc:corvin"
-        ]
-      },
-      "BR-GM-ESTATE": {
-        "title": "[СПОЙЛЕРЫ GM] Подготовка линии дома Корвина",
-        "status": "dormant",
-        "knowledge_ids": [
-          "K900"
+          "npc:corvin",
+          "npc:estate_door_man"
         ],
+        "knowledge_ids": [
+          "K004",
+          "K015",
+          "K016"
+        ],
+        "status": "active",
+        "title": "Наследство Веннов"
+      },
+      "BR-MONASTERY": {
         "key_principals": [
-          "npc:oswin",
-          "npc:tavin"
-        ]
+          "rin",
+          "group:monastery"
+        ],
+        "knowledge_ids": [
+          "K001"
+        ],
+        "status": "active",
+        "title": "Последний Свет и исчезнувшие мотивы"
       }
     },
-    "awareness": {
-      "K001": {},
-      "K002": {
-        "npc:sayren": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+    "campaign_id": "rin-veir",
+    "graph_revision": 2,
+    "policy": {
+      "do_not_infer_unseen_information": true,
+      "knowledge_requires_source": true,
+      "relationships_do_not_grant_knowledge": true
+    },
+    "principals": {
+      "group:caravan": {
+        "description": "Четыре повозки и охрана; прибыли в Вейлхольм.",
+        "kind": "group",
+        "name": "Караван Харрена"
       },
-      "K003": {
-        "npc:sayren": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:edric": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:mara": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "group:circle": {
+        "description": "Фракция, связанная с событиями Серого Брода.",
+        "kind": "group",
+        "name": "Разомкнутый Круг"
       },
-      "K004": {
-        "npc:elira": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:oli": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "group:monastery": {
+        "description": "Орден, воспитавший Рина; причины задания не раскрыты.",
+        "kind": "group",
+        "name": "Монастырь Последнего Света"
       },
-      "K005": {
-        "npc:elira": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:bran": {
+        "description": "Возница каравана.",
+        "kind": "npc",
+        "name": "Бран"
       },
-      "K006": {
-        "npc:harren": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:tessan": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:gart": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:corvin": {
+        "description": "Покойный дядя Элиры, оставил ей наследство в Вейлхольме.",
+        "kind": "npc",
+        "name": "Корвин Венн"
       },
-      "K007": {
-        "npc:harren": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:doren": {
+        "description": "Человек, преследовавший Рина; состоялся разговор.",
+        "kind": "npc",
+        "name": "Дорен Касс"
       },
-      "K008": {
-        "npc:sayren": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:edric": {
+        "description": "Раненый человек, оставлен под присмотром Мары в Сером Броде.",
+        "kind": "npc",
+        "name": "Эдрик Маррен"
       },
-      "K009": {
-        "npc:oli": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:elira": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:elira": {
+        "description": "19 лет, сестра Оли; у предполагаемого наследного дома в старом квартале Вейлхольма.",
+        "kind": "npc",
+        "name": "Элира Венн"
       },
-      "K010": {
-        "npc:oli": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        },
-        "npc:elira": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:estate_door_man": {
+        "description": "Около 40 лет, короткая борода; открыл дверь на стук Элиры. Имя и право находиться в доме не установлены.",
+        "kind": "npc",
+        "name": "Незнакомый мужчина у дома Корвина"
       },
-      "K011": {
-        "npc:harren": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:gart": {
+        "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
+        "kind": "npc",
+        "name": "Гарт"
       },
-      "K012": {
-        "npc:mara": {
-          "state": "knows",
-          "source": "RIN-BASELINE-2026-10-16"
-        }
+      "npc:harren": {
+        "description": "Глава каравана; прибыл в Вейлхольм, сдал чужое имущество, рассчитался с Рином.",
+        "kind": "npc",
+        "name": "Харрен Досс"
+      },
+      "npc:mara": {
+        "description": "Лекарка Серого Брода.",
+        "kind": "npc",
+        "name": "Мара Элден"
+      },
+      "npc:oli": {
+        "description": "7 лет, брат Элиры; у предполагаемого наследного дома в Вейлхольме.",
+        "kind": "npc",
+        "name": "Оли"
+      },
+      "npc:oswin": {
+        "description": "Имя из подготовки к возможной линии наследства; Рину пока неизвестно.",
+        "kind": "npc",
+        "name": "Освин Керр"
+      },
+      "npc:sayren": {
+        "description": "Уже направляется отдельно в Вейлхольм; условлена встреча в «Медном колоколе».",
+        "kind": "npc",
+        "name": "Сайрен"
+      },
+      "npc:tavin": {
+        "description": "Имя из подготовки к возможной линии наследства; Рину пока неизвестно.",
+        "kind": "npc",
+        "name": "Тавин"
+      },
+      "npc:tessan": {
+        "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
+        "kind": "npc",
+        "name": "Тессан"
       }
-    }
-  },
-  "beliefs": {},
-  "threads": {
-    "T001": {
-      "title": "Последний Свет и приказ",
-      "status": "active",
-      "summary": "Скрытые мотивы порученного убийства и найденные документы.",
-      "pressure": "не установлен",
-      "visibility": "party"
     },
-    "T002": {
-      "title": "Изнанка и Разомкнутый Круг",
-      "status": "active",
-      "summary": "Контакты Эдрика, сведения о Седьмом пороге, встреча с Сайреном.",
-      "pressure": "не установлен",
-      "visibility": "party"
-    },
-    "T003": {
-      "title": "Наследство Элиры Венн",
-      "status": "active",
-      "summary": "В Вейлхольме ищут наследный дом и правоустанавливающие документы.",
-      "pressure": "не установлен",
-      "visibility": "party"
-    },
-    "T004": {
-      "title": "Разбойники и возврат имущества",
-      "status": "active",
-      "summary": "Доставить Тессана и Гарта и товары в город, установить владельцев.",
-      "pressure": "на дороге задерживаться нежелательно",
-      "visibility": "party"
-    }
-  },
-  "world_pressures": {},
-  "relationships": {
-    "REL-RIN-ELIRA": {
-      "participants": [
-        "rin",
-        "npc:elira"
-      ],
-      "status": "active",
-      "visibility": "party",
-      "kind": "acquaintance",
-      "label": "Рин — Элира",
-      "formal_status": "Попутчики",
-      "emotional_stage": "Взаимная благодарность после защиты каравана",
-      "pace": "естественный",
-      "dynamics": [
-        "забота об Оли"
-      ],
-      "player_summary": "Рин оплатил дорогу Элиры и Оли, защитил караван и поддержал мальчика. Не навязывать романтическую линию.",
-      "directional": {
-        "npc:elira": {
-          "summary": "Благодарна Рину за помощь брату и безопасную дорогу."
-        }
-      },
-      "evidence": [
-        "K004",
-        "K005",
-        "K010"
-      ]
-    },
-    "REL-RIN-OLI": {
-      "participants": [
-        "rin",
-        "npc:oli"
-      ],
-      "status": "active",
-      "visibility": "party",
-      "kind": "friendship",
-      "label": "Рин — Оли",
-      "formal_status": "Старший защитник и юный попутчик",
-      "emotional_stage": "Оли доверяет Рину",
-      "pace": "формируется",
-      "dynamics": [
-        "учится справляться со страхом"
-      ],
-      "player_summary": "Оли считает Рина примером и попросил рассказать секрет против страха.",
-      "directional": {
-        "npc:oli": {
-          "summary": "Восхищается умением Рина защищать других."
-        }
-      },
-      "evidence": [
-        "K009",
-        "K010"
-      ]
-    },
-    "REL-RIN-SAYREN": {
-      "participants": [
-        "rin",
-        "npc:sayren"
-      ],
-      "status": "active",
-      "visibility": "party",
-      "kind": "alliance",
-      "label": "Рин — Сайрен",
-      "formal_status": "Осторожное сотрудничество",
-      "emotional_stage": "Формирующееся доверие",
-      "pace": "медленно",
-      "dynamics": [
-        "общее расследование"
-      ],
-      "player_summary": "Договорились разделиться по пути в Вейлхольм, встретиться в «Медном колоколе».",
-      "directional": {},
-      "evidence": [
-        "K002",
-        "K008"
-      ]
-    }
+    "schema_version": 1
   },
   "loot_bundles": {
     "caravan_stolen_property": {
-      "owner": "unknown",
-      "status": "custody_pending_restitution",
       "currency_cp": 2099,
       "items": [
         "2 рулона льна",
@@ -954,35 +944,39 @@
         "14 стрел",
         "провизия и походные вещи"
       ],
-      "notes": "Не личная добыча Рина. Везут в Вейлхольм для возвращения владельцам."
+      "notes": "Передано городской страже Вейлхольма по описи; Харрен получил расписку. Не личная добыча Рина. Владельцы ещё не установлены.",
+      "owner": "unknown",
+      "status": "transferred_to_city_guard_pending_restitution"
     }
   },
-  "scene_context": {
-    "mode": "social",
-    "thread_ids": [
-      "T003",
-      "T004"
-    ],
-    "fact_ids": [
-      "K004",
-      "K006",
-      "K009",
-      "K010"
-    ],
-    "resource_keys": {
-      "rin": [
-        "hp",
-        "focus",
-        "personal_money_cp"
-      ]
+  "party": {
+    "location": "Вейлхольм, у дверей дома Корвина Венна",
+    "members": [
+      "rin"
+    ]
+  },
+  "play_rules": {
+    "combat_control": {
+      "gm_controls": [
+        "enemies",
+        "environment",
+        "npc_reactions",
+        "consequences"
+      ],
+      "optional_reactions_require_player_choice": true,
+      "party_controlled_by_player": [
+        "rin"
+      ],
+      "stop_before_each_player_character_turn": true
     },
-    "handoff": {
-      "last_player_input": "Когда чувствуешь, что тебя окутывает страх, не борись с ним. Скажи себе - разрешаю бояться ровно пять ударов сердца. Отсчитываешь. Потом всё. Ты взял его под контроль.",
-      "last_narrative_excerpt": "— Рин, а тебя кто научил этому секрету? Или ты сам придумал?",
-      "open_question": "Оли спросил Рина, кто научил его этому приёму против страха. Игрок ещё не ответил. Не решать за Рина.",
-      "player_intent": null,
-      "source": "Текущая кампания Рина, разговор с Оли и Элирой после засады, 2026-10-16",
-      "source_note": "Сайрен едет отдельно; Эдрик остался у Мары. Новые товары разбойников не принадлежат Рину. События после этой сцены не сыграны."
+    "loot_policy": {
+      "do_not_auto_claim_recovered_stolen_goods": true,
+      "retain_consumables": true
+    },
+    "narrative_control": {
+      "do_not_invent_rin_decisions": true,
+      "player_words_are_woven_into_first_person_narrative": true,
+      "rin_controlled_by_player": true
     }
   },
   "recent_events": [
@@ -1010,45 +1004,191 @@
       "id": "RIN-OLI-FEAR",
       "summary": "Рин похвалил Оли за защиту сестры и объяснил способ выдержать пять ударов сердца во время страха. Оли спросил, кто научил Рина.",
       "visibility": "party"
-    }
-  ],
-  "play_rules": {
-    "narrative_control": {
-      "rin_controlled_by_player": true,
-      "player_words_are_woven_into_first_person_narrative": true,
-      "do_not_invent_rin_decisions": true
     },
-    "combat_control": {
-      "party_controlled_by_player": [
-        "rin"
-      ],
-      "gm_controls": [
-        "enemies",
-        "environment",
-        "npc_reactions",
-        "consequences"
-      ],
-      "stop_before_each_player_character_turn": true,
-      "optional_reactions_require_player_choice": true
-    },
-    "loot_policy": {
-      "retain_consumables": true,
-      "do_not_auto_claim_recovered_stolen_goods": true
-    }
-  },
-  "applied_events": {
-    "RIN-BASELINE-2026-10-16": {
-      "revision": 1,
-      "source": "played scenes + Rin master sheet",
-      "kind": "initialization"
-    }
-  },
-  "commit_history": [
     {
-      "revision": 1,
-      "event_id": "RIN-BASELINE-2026-10-16",
-      "summary": "Инициализация состояния кампании Рина на основании сыгранного."
+      "id": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+      "summary": "Сыгранное завершение караванного пути: Рин ответил Оли и похвалил его, ночевал с караваном (длительный отдых), позавтракал с Веннами и согласился на условное приглашение в дом; караван объехал повреждённый мост через брод, прибыл в Вейлхольм, передал пленников и чужие товары городской страже; Харрен выплатил 12 зм; Рин сопроводил Элиру и Оли к предполагаемому дому Корвина. Мужчина открыл дверь и задал вопрос: «— Добрый вечер. Вам кого?» Время примерно сутки от предыдущей опоры, точные часы не установлены.",
+      "visibility": "party"
     }
   ],
-  "event_unique_keys": {}
+  "relationships": {
+    "REL-RIN-ELIRA": {
+      "directional": {
+        "npc:elira": {
+          "summary": "Благодарна за помощь, приглашает остановиться у них при наличии комнаты."
+        }
+      },
+      "dynamics": [
+        "забота об Оли"
+      ],
+      "emotional_stage": "Доверие и благодарность, добровольное приглашение остановиться",
+      "evidence": [
+        "K004",
+        "K005",
+        "K010",
+        "K015"
+      ],
+      "formal_status": "Бывшие попутчики; приглашение в дом при подтверждении наследства",
+      "kind": "acquaintance",
+      "label": "Рин — Элира",
+      "pace": "естественный",
+      "participants": [
+        "rin",
+        "npc:elira"
+      ],
+      "player_summary": "Элира предложила Рину комнату, если с наследством всё получится и будет свободное место. Рин согласился, затем сопроводил её и Оли к дому. Романтика не установлена.",
+      "status": "active",
+      "visibility": "party"
+    },
+    "REL-RIN-OLI": {
+      "directional": {
+        "npc:oli": {
+          "summary": "Восхищается умением Рина защищать других."
+        }
+      },
+      "dynamics": [
+        "учится справляться со страхом"
+      ],
+      "emotional_stage": "Оли доверяет Рину, ищет его одобрения и рад его компании",
+      "evidence": [
+        "K009",
+        "K010",
+        "K018"
+      ],
+      "formal_status": "Старший защитник и юный попутчик",
+      "kind": "friendship",
+      "label": "Рин — Оли",
+      "pace": "формируется",
+      "participants": [
+        "rin",
+        "npc:oli"
+      ],
+      "player_summary": "Рин поделился страхом и похвалил Оли за то, что он не оставил сестру; Оли рад совместному завтраку и предложил Рину пожить у них.",
+      "status": "active",
+      "visibility": "party"
+    },
+    "REL-RIN-SAYREN": {
+      "directional": {},
+      "dynamics": [
+        "общее расследование"
+      ],
+      "emotional_stage": "Формирующееся доверие",
+      "evidence": [
+        "K002",
+        "K008"
+      ],
+      "formal_status": "Осторожное сотрудничество",
+      "kind": "alliance",
+      "label": "Рин — Сайрен",
+      "pace": "медленно",
+      "participants": [
+        "rin",
+        "npc:sayren"
+      ],
+      "player_summary": "Договорились разделиться по пути в Вейлхольм, встретиться в «Медном колоколе».",
+      "status": "active",
+      "visibility": "party"
+    }
+  },
+  "scene_context": {
+    "fact_ids": [
+      "K004",
+      "K015",
+      "K016",
+      "K013",
+      "K014",
+      "K008"
+    ],
+    "handoff": {
+      "last_narrative_excerpt": "— Добрый вечер. Вам кого?",
+      "last_player_input": "Идем к их дому.",
+      "open_question": "Неизвестный мужчина открыл дверь предполагаемого наследного дома Корвина и спросил, кого ищут. Игрок ещё не ответил и не совершал действий после вопроса.",
+      "player_intent": "Сопроводить Элиру и Оли к дому и проверить, всё ли в порядке; затем самостоятельно решить, куда идти.",
+      "source": "Сыгранный чат; «Рин Вейр — летопись.txt», первый пакет 10 игровых ответов, 25.12.2026.",
+      "source_note": "Предыдущая записанная сцена rev 1 была вечером второго дня пути; длительный отдых, прибытие к дому в третий день и выплата 12 зм уже сыграны. Приблизительно 24 часа от опоры: точных часов в повествовании нет. Личность незнакомца не установлена. Не выяснять исход наследства или ответ Рина автоматически."
+    },
+    "mode": "social",
+    "resource_keys": {
+      "rin": [
+        "hp",
+        "focus",
+        "personal_money_cp"
+      ]
+    },
+    "thread_ids": [
+      "T003",
+      "T004",
+      "T002"
+    ]
+  },
+  "schema_version": 2,
+  "state_revision": 2,
+  "threads": {
+    "T001": {
+      "pressure": "не установлен",
+      "status": "active",
+      "summary": "Скрытые мотивы порученного убийства и найденные документы.",
+      "title": "Последний Свет и приказ",
+      "visibility": "party"
+    },
+    "T002": {
+      "pressure": "не установлен",
+      "status": "active",
+      "summary": "Контакты Эдрика, сведения о Седьмом пороге, встреча с Сайреном.",
+      "title": "Изнанка и Разомкнутый Круг",
+      "visibility": "party"
+    },
+    "T003": {
+      "pressure": "не установлен",
+      "status": "active",
+      "summary": "Рин и Венны пришли к предполагаемому наследному дому; в доме находится неизвестный мужчина. Наследственные права и доступ в дом ещё предстоит выяснить.",
+      "title": "Наследство Элиры Венн",
+      "visibility": "party"
+    },
+    "T004": {
+      "pressure": "Награда и возврат имущества владельцам не подтверждены",
+      "status": "active",
+      "summary": "Тессан, Гарт и чужое имущество сданы городской страже Вейлхольма. Владельцы и возможное вознаграждение подлежат проверке; Рин записан свидетелем.",
+      "title": "Разбойники и возврат имущества",
+      "visibility": "party"
+    }
+  },
+  "world": {
+    "current_region": "Вейлхольм, старый квартал",
+    "current_scene": "У дверей предполагаемого наследного дома Корвина Венна; незнакомый мужчина открыл дверь и спросил, кого ищут.",
+    "date_label": "Вечер третьего дня пути; календарная дата мира неизвестна",
+    "scene_knowledge_branches": [
+      "BR-INHERITANCE",
+      "BR-CARAVAN"
+    ],
+    "scene_knowledge_notice": "Секреты GM доступны в репозитории с маркировкой [СПОЙЛЕРЫ], но не знания Рина.",
+    "scene_participants": [
+      "rin",
+      "npc:elira",
+      "npc:oli",
+      "npc:estate_door_man"
+    ],
+    "time_label": "Вечер, после прибытия в город (время приблизительное)",
+    "timekeeping": {
+      "anchor_event": "RIN-CARAVAN-AFTER-AMBUSH-BASELINE",
+      "anchor_label": "Сцена у третьей повозки после засады",
+      "elapsed_full_days_from_anchor": 1,
+      "elapsed_hours_from_anchor": 24,
+      "elapsed_seconds_from_anchor": 86400,
+      "policy": "Время от этой сцены; прошлые дни не домысливать. Только advance_time."
+    },
+    "travel_event": {
+      "captives": [
+        "npc:tessan",
+        "npc:gart"
+      ],
+      "caravan_wagons": 4,
+      "destination": "Вейлхольм",
+      "kind": "caravan_arrived",
+      "recovered_goods": "transferred_to_city_guard_pending_restitution",
+      "road_obstacle": "сломанный мост, караван успешно переправился вброд",
+      "status": "resolved"
+    }
+  },
+  "world_pressures": {}
 }

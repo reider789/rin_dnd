@@ -1,0 +1,480 @@
+{
+  "event": {
+    "id": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+    "summary": "Сыгранное завершение караванного пути: Рин ответил Оли и похвалил его, ночевал с караваном (длительный отдых), позавтракал с Веннами и согласился на условное приглашение в дом; караван объехал повреждённый мост через брод, прибыл в Вейлхольм, передал пленников и чужие товары городской страже; Харрен выплатил 12 зм; Рин сопроводил Элиру и Оли к предполагаемому дому Корвина. Мужчина открыл дверь и задал вопрос: «— Добрый вечер. Вам кого?» Время примерно сутки от предыдущей опоры, точные часы не установлены.",
+    "visibility": "party"
+  },
+  "expected_state_revision": 1,
+  "operations": [
+    {
+      "hours": 24,
+      "type": "advance_time"
+    },
+    {
+      "delta": 3,
+      "id": "rin",
+      "resource": "focus",
+      "type": "adjust_resource"
+    },
+    {
+      "delta": 1200,
+      "id": "rin",
+      "resource": "personal_money_cp",
+      "type": "adjust_resource"
+    },
+    {
+      "field": "current_region",
+      "type": "set_world_field",
+      "value": "Вейлхольм, старый квартал"
+    },
+    {
+      "field": "current_scene",
+      "type": "set_world_field",
+      "value": "У дверей предполагаемого наследного дома Корвина Венна; незнакомый мужчина открыл дверь и спросил, кого ищут."
+    },
+    {
+      "field": "date_label",
+      "type": "set_world_field",
+      "value": "Вечер третьего дня пути; календарная дата мира неизвестна"
+    },
+    {
+      "field": "time_label",
+      "type": "set_world_field",
+      "value": "Вечер, после прибытия в город (время приблизительное)"
+    },
+    {
+      "field": "travel_event",
+      "type": "set_world_field",
+      "value": {
+        "captives": [
+          "npc:tessan",
+          "npc:gart"
+        ],
+        "caravan_wagons": 4,
+        "destination": "Вейлхольм",
+        "kind": "caravan_arrived",
+        "recovered_goods": "transferred_to_city_guard_pending_restitution",
+        "road_obstacle": "сломанный мост, караван успешно переправился вброд",
+        "status": "resolved"
+      }
+    },
+    {
+      "field": "location",
+      "type": "set_party_field",
+      "value": "Вейлхольм, у дверей дома Корвина Венна"
+    },
+    {
+      "field": "location",
+      "id": "rin",
+      "type": "set_character_field",
+      "value": "Вейлхольм, старый квартал, у входа в дом Корвина"
+    },
+    {
+      "field": "state",
+      "id": "rin",
+      "type": "set_character_field",
+      "value": "После длительного отдыха, невредим; караванный контракт завершён; с Элирой и Оли у предполагаемого наследного дома."
+    },
+    {
+      "field": "goal",
+      "id": "rin",
+      "type": "set_character_field",
+      "value": "Проверить, всё ли в порядке у Элиры и Оли; затем решить, куда двигаться. Расследование Изнанки и встреча с Сайреном остаются открытыми."
+    },
+    {
+      "field": "status",
+      "id": "caravan_stolen_property",
+      "type": "set_loot_bundle_field",
+      "value": "transferred_to_city_guard_pending_restitution"
+    },
+    {
+      "field": "notes",
+      "id": "caravan_stolen_property",
+      "type": "set_loot_bundle_field",
+      "value": "Передано городской страже Вейлхольма по описи; Харрен получил расписку. Не личная добыча Рина. Владельцы ещё не установлены."
+    },
+    {
+      "field": "summary",
+      "id": "T004",
+      "type": "set_thread_field",
+      "value": "Тессан, Гарт и чужое имущество сданы городской страже Вейлхольма. Владельцы и возможное вознаграждение подлежат проверке; Рин записан свидетелем."
+    },
+    {
+      "field": "pressure",
+      "id": "T004",
+      "type": "set_thread_field",
+      "value": "Награда и возврат имущества владельцам не подтверждены"
+    },
+    {
+      "field": "summary",
+      "id": "T003",
+      "type": "set_thread_field",
+      "value": "Рин и Венны пришли к предполагаемому наследному дому; в доме находится неизвестный мужчина. Наследственные права и доступ в дом ещё предстоит выяснить."
+    },
+    {
+      "fact": "Тессан и Гарт переданы городской страже Вейлхольма; все найденные у разбойников чужие товары и 20 зм 9 см 9 мм переданы отдельно по описи. Возврат владельцам ещё не подтверждён; возможное вознаграждение от города не установлено.",
+      "id": "K013",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K013",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Харрен Досс выплатил Рину 6 зм за три дня караванной охраны и 6 зм дополнительной награды за защиту. Контракт завершён, личные трофеи остались у Рина.",
+      "id": "K014",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K014",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Элира предложила Рину остановиться в доме, если наследство подтвердится и найдётся свободная комната. Рин с радостью согласился на предложение при этих условиях.",
+      "id": "K015",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K015",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Вечером третьего дня пути Рин, Элира и Оли дошли до предполагаемого наследного двухэтажного дома Корвина в старом квартале Вейлхольма. Внутри горит свет, из трубы идёт дым; на стук Элиры дверь открыл незнакомый мужчина около сорока лет. Личность и основания его присутствия неизвестны.",
+      "id": "K016",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K016",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Стражник у ворот записал Рина Вейра свидетелем, адрес не указан; рекомендовал «Медный колокол» в южном квартале и «Старую липу» возле торговой площади.",
+      "id": "K017",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K017",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Рин рассказал Оли, что научился справляться со страхом в монастыре, сам боится первые пять секунд и действует несмотря на страх. Похвалил за то, что остался рядом с сестрой.",
+      "id": "K018",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K018",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "id": "K007",
+      "reason": "Уже сыгранная передача товаров и монет по описи городской страже",
+      "replacement_ids": [
+        "K013"
+      ],
+      "type": "supersede_knowledge"
+    },
+    {
+      "id": "npc:estate_door_man",
+      "type": "register_principal",
+      "value": {
+        "description": "Около 40 лет, короткая борода; открыл дверь на стук Элиры. Имя и право находиться в доме не установлены.",
+        "kind": "npc",
+        "name": "Незнакомый мужчина у дома Корвина"
+      }
+    },
+    {
+      "id": "BR-CARAVAN",
+      "type": "upsert_knowledge_branch",
+      "value": {
+        "key_principals": [
+          "rin",
+          "npc:harren",
+          "npc:elira",
+          "npc:oli"
+        ],
+        "knowledge_ids": [
+          "K005",
+          "K006",
+          "K007",
+          "K009",
+          "K010",
+          "K011",
+          "K013",
+          "K014",
+          "K017",
+          "K018"
+        ],
+        "status": "active",
+        "title": "Засада и дорога в Вейлхольм"
+      }
+    },
+    {
+      "id": "BR-INHERITANCE",
+      "type": "upsert_knowledge_branch",
+      "value": {
+        "key_principals": [
+          "rin",
+          "npc:elira",
+          "npc:oli",
+          "npc:corvin",
+          "npc:estate_door_man"
+        ],
+        "knowledge_ids": [
+          "K004",
+          "K015",
+          "K016"
+        ],
+        "status": "active",
+        "title": "Наследство Веннов"
+      }
+    },
+    {
+      "fact_id": "K013",
+      "principal_id": "npc:harren",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K014",
+      "principal_id": "npc:harren",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K015",
+      "principal_id": "npc:elira",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K015",
+      "principal_id": "npc:oli",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K016",
+      "principal_id": "npc:elira",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K016",
+      "principal_id": "npc:oli",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K018",
+      "principal_id": "npc:oli",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    {
+      "field": "formal_status",
+      "id": "REL-RIN-ELIRA",
+      "type": "set_relationship_field",
+      "value": "Бывшие попутчики; приглашение в дом при подтверждении наследства"
+    },
+    {
+      "field": "emotional_stage",
+      "id": "REL-RIN-ELIRA",
+      "type": "set_relationship_field",
+      "value": "Доверие и благодарность, добровольное приглашение остановиться"
+    },
+    {
+      "field": "player_summary",
+      "id": "REL-RIN-ELIRA",
+      "type": "set_relationship_field",
+      "value": "Элира предложила Рину комнату, если с наследством всё получится и будет свободное место. Рин согласился, затем сопроводил её и Оли к дому. Романтика не установлена."
+    },
+    {
+      "field": "directional",
+      "id": "REL-RIN-ELIRA",
+      "type": "set_relationship_field",
+      "value": {
+        "npc:elira": {
+          "summary": "Благодарна за помощь, приглашает остановиться у них при наличии комнаты."
+        }
+      }
+    },
+    {
+      "event": "K015",
+      "id": "REL-RIN-ELIRA",
+      "type": "append_relationship_event"
+    },
+    {
+      "field": "emotional_stage",
+      "id": "REL-RIN-OLI",
+      "type": "set_relationship_field",
+      "value": "Оли доверяет Рину, ищет его одобрения и рад его компании"
+    },
+    {
+      "field": "player_summary",
+      "id": "REL-RIN-OLI",
+      "type": "set_relationship_field",
+      "value": "Рин поделился страхом и похвалил Оли за то, что он не оставил сестру; Оли рад совместному завтраку и предложил Рину пожить у них."
+    },
+    {
+      "event": "K018",
+      "id": "REL-RIN-OLI",
+      "type": "append_relationship_event"
+    },
+    {
+      "field": "scene_knowledge_branches",
+      "type": "set_world_field",
+      "value": [
+        "BR-INHERITANCE",
+        "BR-CARAVAN"
+      ]
+    },
+    {
+      "type": "set_scene_participants",
+      "value": [
+        "rin",
+        "npc:elira",
+        "npc:oli",
+        "npc:estate_door_man"
+      ]
+    },
+    {
+      "type": "set_scene_context",
+      "value": {
+        "fact_ids": [
+          "K004",
+          "K015",
+          "K016",
+          "K013",
+          "K014",
+          "K008"
+        ],
+        "handoff": {
+          "last_narrative_excerpt": "— Добрый вечер. Вам кого?",
+          "last_player_input": "Идем к их дому.",
+          "open_question": "Неизвестный мужчина открыл дверь предполагаемого наследного дома Корвина и спросил, кого ищут. Игрок ещё не ответил и не совершал действий после вопроса.",
+          "player_intent": "Сопроводить Элиру и Оли к дому и проверить, всё ли в порядке; затем самостоятельно решить, куда идти.",
+          "source": "Сыгранный чат; «Рин Вейр — летопись.txt», первый пакет 10 игровых ответов, 25.12.2026.",
+          "source_note": "Предыдущая записанная сцена rev 1 была вечером второго дня пути; длительный отдых, прибытие к дому в третий день и выплата 12 зм уже сыграны. Приблизительно 24 часа от опоры: точных часов в повествовании нет. Личность незнакомца не установлена. Не выяснять исход наследства или ответ Рина автоматически."
+        },
+        "mode": "social",
+        "resource_keys": {
+          "rin": [
+            "hp",
+            "focus",
+            "personal_money_cp"
+          ]
+        },
+        "thread_ids": [
+          "T003",
+          "T004",
+          "T002"
+        ]
+      }
+    },
+    {
+      "id": "npc:tessan",
+      "type": "register_principal",
+      "value": {
+        "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
+        "kind": "npc",
+        "name": "Тессан"
+      }
+    },
+    {
+      "id": "npc:gart",
+      "type": "register_principal",
+      "value": {
+        "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
+        "kind": "npc",
+        "name": "Гарт"
+      }
+    },
+    {
+      "id": "npc:elira",
+      "type": "register_principal",
+      "value": {
+        "description": "19 лет, сестра Оли; у предполагаемого наследного дома в старом квартале Вейлхольма.",
+        "kind": "npc",
+        "name": "Элира Венн"
+      }
+    },
+    {
+      "id": "npc:oli",
+      "type": "register_principal",
+      "value": {
+        "description": "7 лет, брат Элиры; у предполагаемого наследного дома в Вейлхольме.",
+        "kind": "npc",
+        "name": "Оли"
+      }
+    },
+    {
+      "id": "npc:harren",
+      "type": "register_principal",
+      "value": {
+        "description": "Глава каравана; прибыл в Вейлхольм, сдал чужое имущество, рассчитался с Рином.",
+        "kind": "npc",
+        "name": "Харрен Досс"
+      }
+    },
+    {
+      "id": "group:caravan",
+      "type": "register_principal",
+      "value": {
+        "description": "Четыре повозки и охрана; прибыли в Вейлхольм.",
+        "kind": "group",
+        "name": "Караван Харрена"
+      }
+    }
+  ]
+}

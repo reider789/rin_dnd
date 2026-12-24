@@ -94,6 +94,44 @@
         "source": "RIN-BASELINE-2026-10-16",
         "state": "knows"
       }
+    },
+    "K013": {
+      "npc:harren": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    "K014": {
+      "npc:harren": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    "K015": {
+      "npc:elira": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    "K016": {
+      "npc:elira": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
+    },
+    "K018": {
+      "npc:oli": {
+        "source": "RIN-VEILHOLM-ARRIVAL-ESTATE-DOOR",
+        "state": "knows"
+      }
     }
   },
   "branches": {
@@ -110,7 +148,11 @@
         "K007",
         "K009",
         "K010",
-        "K011"
+        "K011",
+        "K013",
+        "K014",
+        "K017",
+        "K018"
       ],
       "status": "active",
       "title": "Засада и дорога в Вейлхольм"
@@ -146,10 +188,13 @@
         "rin",
         "npc:elira",
         "npc:oli",
-        "npc:corvin"
+        "npc:corvin",
+        "npc:estate_door_man"
       ],
       "knowledge_ids": [
-        "K004"
+        "K004",
+        "K015",
+        "K016"
       ],
       "status": "active",
       "title": "Наследство Веннов"
@@ -167,7 +212,7 @@
     }
   },
   "campaign_id": "rin-veir",
-  "graph_revision": 1,
+  "graph_revision": 2,
   "policy": {
     "do_not_infer_unseen_information": true,
     "knowledge_requires_source": true,
@@ -175,7 +220,7 @@
   },
   "principals": {
     "group:caravan": {
-      "description": "Четыре повозки и охрана; едет в Вейлхольм.",
+      "description": "Четыре повозки и охрана; прибыли в Вейлхольм.",
       "kind": "group",
       "name": "Караван Харрена"
     },
@@ -210,17 +255,22 @@
       "name": "Эдрик Маррен"
     },
     "npc:elira": {
-      "description": "19 лет, сестра Оли. Едет в Вейлхольм разбираться с наследством.",
+      "description": "19 лет, сестра Оли; у предполагаемого наследного дома в старом квартале Вейлхольма.",
       "kind": "npc",
       "name": "Элира Венн"
     },
+    "npc:estate_door_man": {
+      "description": "Около 40 лет, короткая борода; открыл дверь на стук Элиры. Имя и право находиться в доме не установлены.",
+      "kind": "npc",
+      "name": "Незнакомый мужчина у дома Корвина"
+    },
     "npc:gart": {
-      "description": "Разбойник, взят живым; ушиблен, способен ходить.",
+      "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
       "kind": "npc",
       "name": "Гарт"
     },
     "npc:harren": {
-      "description": "Глава каравана; отвечает за груз и безопасность.",
+      "description": "Глава каравана; прибыл в Вейлхольм, сдал чужое имущество, рассчитался с Рином.",
       "kind": "npc",
       "name": "Харрен Досс"
     },
@@ -230,7 +280,7 @@
       "name": "Мара Элден"
     },
     "npc:oli": {
-      "description": "7 лет, брат Элиры; напуган засадой, учится справляться со страхом.",
+      "description": "7 лет, брат Элиры; у предполагаемого наследного дома в Вейлхольме.",
       "kind": "npc",
       "name": "Оли"
     },
@@ -250,7 +300,7 @@
       "name": "Тавин"
     },
     "npc:tessan": {
-      "description": "Разбойник, взят живым; пленник каравана.",
+      "description": "Дорожный разбойник, взят живым и передан городской страже Вейлхольма.",
       "kind": "npc",
       "name": "Тессан"
     }
