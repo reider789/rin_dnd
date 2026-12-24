@@ -162,6 +162,76 @@
         "source": "RIN-ESTATE-HALT-OFFICE",
         "state": "knows"
       }
+    },
+    "K023": {
+      "npc:elira": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    "K024": {
+      "npc:elira": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:tavin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    "K025": {
+      "npc:elira": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:tavin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    "K026": {
+      "npc:elira": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    "K027": {
+      "npc:oswin": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
     }
   },
   "branches": {
@@ -220,7 +290,9 @@
         "npc:oli",
         "npc:corvin",
         "npc:oswin",
-        "npc:loren_halt"
+        "npc:loren_halt",
+        "npc:tavin",
+        "npc:registry_messenger"
       ],
       "knowledge_ids": [
         "K004",
@@ -229,7 +301,12 @@
         "K019",
         "K020",
         "K021",
-        "K022"
+        "K022",
+        "K023",
+        "K024",
+        "K025",
+        "K026",
+        "K027"
       ],
       "status": "active",
       "title": "Наследство Веннов"
@@ -247,7 +324,7 @@
     }
   },
   "campaign_id": "rin-veir",
-  "graph_revision": 3,
+  "graph_revision": 4,
   "policy": {
     "do_not_infer_unseen_information": true,
     "knowledge_requires_source": true,
@@ -290,7 +367,7 @@
       "name": "Эдрик Маррен"
     },
     "npc:elira": {
-      "description": "19 лет, сестра Оли; у предполагаемого наследного дома в старом квартале Вейлхольма.",
+      "description": "19 лет, оспаривает подпись под отказом от наследства; переночевала с Оли в комнате на втором этаже дома Корвина.",
       "kind": "npc",
       "name": "Элира Венн"
     },
@@ -320,14 +397,19 @@
       "name": "Мара Элден"
     },
     "npc:oli": {
-      "description": "7 лет, брат Элиры; у предполагаемого наследного дома в Вейлхольме.",
+      "description": "7 лет, брат Элиры; переночевал с сестрой в предложенной Освином комнате.",
       "kind": "npc",
       "name": "Оли"
     },
     "npc:oswin": {
-      "description": "Мужчина около 40 лет, короткая борода; утверждает, что купил дом Корвина через Лорена Хальта за 240 зм; пришёл в контору с документами. Юридическое право не установлено.",
+      "description": "Претендент на дом Корвина, предъявил договор на 240 зм; согласился выяснить спор и предоставил Веннам и Рину временный ночлег, позвал завтракать.",
       "kind": "npc",
       "name": "Освин Керр"
+    },
+    "npc:registry_messenger": {
+      "description": "Согласно показаниям Тавина, принёс отказ, ранее замечен среди писарей регистрационной конторы. Имя, должность и возможная причастность не установлены.",
+      "kind": "npc",
+      "name": "Неустановленный посыльный со шрамом над левой бровью"
     },
     "npc:sayren": {
       "description": "Уже направляется отдельно в Вейлхольм; условлена встреча в «Медном колоколе».",
@@ -335,7 +417,7 @@
       "name": "Сайрен"
     },
     "npc:tavin": {
-      "description": "Имя из подготовки к возможной линии наследства; Рину пока неизвестно.",
+      "description": "Помощник Лорена Хальта, около 20 лет, живёт над пекарней рядом с конторой на улице Медников; по его показанию, принял спорный отказ и может опознать доставившего его человека.",
       "kind": "npc",
       "name": "Тавин"
     },

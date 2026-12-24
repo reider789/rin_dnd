@@ -1,0 +1,441 @@
+{
+  "event": {
+    "id": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+    "summary": "Сыграно: Хальт показал оспоренный отказ от наследства, Элира отрицает подпись; Тавин сообщил о доставившем его человеке со шрамом над левой бровью, ранее замеченном среди писарей регистрационной конторы. Стороны договорились утром проверить бумаги и попытаться опознать его. Освин дал временный ночлег Веннам и Рину. Рин проверил, что дети устроились, переночевал внизу; спокойная ночь, полный длительный отдых. Утром Освин спросил, проснулся ли Рин, завтрак готов. Время учтено ориентировочно, исход наследственного спора не установлен.",
+    "visibility": "party"
+  },
+  "expected_state_revision": 4,
+  "operations": [
+    {
+      "hours": 9,
+      "type": "advance_time"
+    },
+    {
+      "field": "current_scene",
+      "type": "set_world_field",
+      "value": "Утро в доме Корвина Венна, Вейлхольм; Рин в предложенной комнате первого этажа после длительного отдыха, Освин стучит в дверь и зовёт завтракать."
+    },
+    {
+      "field": "date_label",
+      "type": "set_world_field",
+      "value": "Утро дня после прибытия в Вейлхольм (календарная дата мира неизвестна)"
+    },
+    {
+      "field": "time_label",
+      "type": "set_world_field",
+      "value": "Утро, после ночного отдыха (приблизительное время)"
+    },
+    {
+      "field": "location",
+      "type": "set_party_field",
+      "value": "Вейлхольм, дом Корвина Венна"
+    },
+    {
+      "field": "location",
+      "id": "rin",
+      "type": "set_character_field",
+      "value": "Вейлхольм, дом Корвина Венна, свободная комната первого этажа"
+    },
+    {
+      "field": "state",
+      "id": "rin",
+      "type": "set_character_field",
+      "value": "Невредим, длительный отдых завершён, все восстанавливаемые ресурсы полны; Освин зовёт завтракать."
+    },
+    {
+      "field": "goal",
+      "id": "rin",
+      "type": "set_character_field",
+      "value": "Проверить спорный отказ от наследства с Элирой, Оли, Освином, Хальтом и Тавином; затем самостоятельно решить дальнейшие действия. Расследование Изнанки и встреча с Сайреном остаются открытыми."
+    },
+    {
+      "field": "summary",
+      "id": "T003",
+      "type": "set_thread_field",
+      "value": "Хальт показал спорный отказ от наследства за два дня до продажи дома Освину; Элира отрицает подпись. Тавин сообщил о посыльном со шрамом над левой бровью, которого видел среди писарей регистрационной конторы. Утром условлено проверить документы и опознать доставившего отказ. Освин дал Веннам и Рину временный ночлег; право собственности не установлено."
+    },
+    {
+      "field": "pressure",
+      "id": "T003",
+      "type": "set_thread_field",
+      "value": "Проверка спорного отказа и сделки; временный мирный ночлег, срочность угрозы не установлена"
+    },
+    {
+      "fact": "Хальт показал документ, который выдаёт за отказ Элиры от наследства: по его словам, получен утром за два дня до продажи Освину, заверен печатью и содержит подпись «Элира Венн». Элира категорически отрицает, что подписывала его. Подлинность оспорена, автор подделки (если она подтвердится) не установлен.",
+      "id": "K023",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K023",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Помощник Хальта Тавин, около двадцати лет, сообщил, что лично принял отказ от мужчины, представившегося посыльным. По словам Тавина, он ранее видел его среди писарей регистрационной конторы и сможет узнать по заметному шраму над левой бровью. Незнакомец просил срочной передачи Хальту, поскольку на дом уже был покупатель. Имени в журнале нет.",
+      "id": "K024",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K024",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Хальт согласился вместе с Тавином утром пойти в регистрационную контору, чтобы проверить, кем заверен отказ и оформлена продажа; Тавин согласен опознать доставившего документ. Проверка ещё не началась.",
+      "id": "K025",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K025",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Освин предложил Элире и Оли свободную комнату на втором этаже, а Рину свободную комнату внизу; договорились, что до выяснения прав никто никого не выселяет. Рин остался с ними, проверил, что Венны устроились, и переночевал внизу на своих постельных принадлежностях.",
+      "id": "K026",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K026",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "fact": "Ночь в доме Корвина прошла спокойно. Длительный отдых завершён; утром Освин постучал в дверь Рина и сообщил, что завтрак готов. Игрок ещё не ответил.",
+      "id": "K027",
+      "known_by": [
+        "rin"
+      ],
+      "type": "add_knowledge"
+    },
+    {
+      "field": "visibility",
+      "id": "K027",
+      "type": "set_knowledge_field",
+      "value": "party"
+    },
+    {
+      "id": "npc:tavin",
+      "type": "register_principal",
+      "value": {
+        "description": "Помощник Лорена Хальта, около 20 лет, живёт над пекарней рядом с конторой на улице Медников; по его показанию, принял спорный отказ и может опознать доставившего его человека.",
+        "kind": "npc",
+        "name": "Тавин"
+      }
+    },
+    {
+      "id": "npc:registry_messenger",
+      "type": "register_principal",
+      "value": {
+        "description": "Согласно показаниям Тавина, принёс отказ, ранее замечен среди писарей регистрационной конторы. Имя, должность и возможная причастность не установлены.",
+        "kind": "npc",
+        "name": "Неустановленный посыльный со шрамом над левой бровью"
+      }
+    },
+    {
+      "id": "npc:oswin",
+      "type": "register_principal",
+      "value": {
+        "description": "Претендент на дом Корвина, предъявил договор на 240 зм; согласился выяснить спор и предоставил Веннам и Рину временный ночлег, позвал завтракать.",
+        "kind": "npc",
+        "name": "Освин Керр"
+      }
+    },
+    {
+      "id": "npc:elira",
+      "type": "register_principal",
+      "value": {
+        "description": "19 лет, оспаривает подпись под отказом от наследства; переночевала с Оли в комнате на втором этаже дома Корвина.",
+        "kind": "npc",
+        "name": "Элира Венн"
+      }
+    },
+    {
+      "id": "npc:oli",
+      "type": "register_principal",
+      "value": {
+        "description": "7 лет, брат Элиры; переночевал с сестрой в предложенной Освином комнате.",
+        "kind": "npc",
+        "name": "Оли"
+      }
+    },
+    {
+      "id": "BR-INHERITANCE",
+      "type": "upsert_knowledge_branch",
+      "value": {
+        "key_principals": [
+          "rin",
+          "npc:elira",
+          "npc:oli",
+          "npc:corvin",
+          "npc:oswin",
+          "npc:loren_halt",
+          "npc:tavin",
+          "npc:registry_messenger"
+        ],
+        "knowledge_ids": [
+          "K004",
+          "K015",
+          "K016",
+          "K019",
+          "K020",
+          "K021",
+          "K022",
+          "K023",
+          "K024",
+          "K025",
+          "K026",
+          "K027"
+        ],
+        "status": "active",
+        "title": "Наследство Веннов"
+      }
+    },
+    {
+      "fact_id": "K023",
+      "principal_id": "npc:elira",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K023",
+      "principal_id": "npc:loren_halt",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K023",
+      "principal_id": "npc:oswin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K024",
+      "principal_id": "npc:tavin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K024",
+      "principal_id": "npc:elira",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K024",
+      "principal_id": "npc:loren_halt",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K024",
+      "principal_id": "npc:oswin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K025",
+      "principal_id": "npc:tavin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K025",
+      "principal_id": "npc:elira",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K025",
+      "principal_id": "npc:loren_halt",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K025",
+      "principal_id": "npc:oswin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K026",
+      "principal_id": "npc:elira",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K026",
+      "principal_id": "npc:oli",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K026",
+      "principal_id": "npc:oswin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "fact_id": "K027",
+      "principal_id": "npc:oswin",
+      "type": "set_awareness",
+      "value": {
+        "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+        "state": "knows"
+      }
+    },
+    {
+      "id": "REL-RIN-OSWIN",
+      "type": "upsert_relationship",
+      "value": {
+        "directional": {
+          "npc:oswin": {
+            "summary": "Согласился сотрудничать и предоставил временный ночлег."
+          }
+        },
+        "dynamics": [
+          "Рин не требует немедленного выселения",
+          "Освин предоставил ночлег"
+        ],
+        "emotional_stage": "Деловая доброжелательность",
+        "evidence": [
+          "K019",
+          "K021",
+          "K026",
+          "K027"
+        ],
+        "formal_status": "Временное гостеприимство и сотрудничество по спору о доме",
+        "kind": "acquaintance",
+        "label": "Рин — Освин",
+        "pace": "первые совместные действия",
+        "participants": [
+          "rin",
+          "npc:oswin"
+        ],
+        "player_summary": "Рин признал, что Освин заплатил за дом, и предложил разобраться вместе. Освин предложил жильё до выяснения права собственности, пригласил завтракать.",
+        "status": "active",
+        "visibility": "party"
+      }
+    },
+    {
+      "event": "K026",
+      "id": "REL-RIN-ELIRA",
+      "type": "append_relationship_event"
+    },
+    {
+      "event": "K026",
+      "id": "REL-RIN-OLI",
+      "type": "append_relationship_event"
+    },
+    {
+      "field": "scene_knowledge_branches",
+      "type": "set_world_field",
+      "value": [
+        "BR-INHERITANCE",
+        "BR-CIRCLE"
+      ]
+    },
+    {
+      "type": "set_scene_participants",
+      "value": [
+        "rin",
+        "npc:oswin"
+      ]
+    },
+    {
+      "type": "set_scene_context",
+      "value": {
+        "fact_ids": [
+          "K023",
+          "K024",
+          "K025",
+          "K026",
+          "K027",
+          "K008"
+        ],
+        "handoff": {
+          "last_narrative_excerpt": "— Рин, вы уже проснулись? Завтрак готов.",
+          "last_player_input": "Да, пока оставлять Галиру и Олю без присмотра я не собираюсь. Спасибо за понимание. Мы идем в дом, устраиваемся на ночлег. Я еще раз проверяю, хорошо ли устроились Элира и Оли. Говорю, что пусть не переживают, со всем разберемся. И отправляюсь в предложенную комнату. Устраиваю себе там место для ночлега и спим. Если за ночь никаких событий не происходит, то наступает утро",
+          "open_question": "Освин стучит в дверь комнаты и зовёт Рина завтракать. Длительный отдых уже завершён; игрок ещё не ответил и не отправился в регистрационную контору.",
+          "player_intent": "Не оставлять Элиру и Оли без присмотра, выяснить обстоятельства наследства; утреннее действие ещё не выбрано.",
+          "source": "Сыгранный чат; «Рин Вейр — летопись.txt», второй пакет 10 игровых ответов, всего 20.",
+          "source_note": "Монах 4 / Разбойник 1, общий уровень 5, Скрытник уже применён. Переход через вечер к утру санкционирован игроком, 9 часов учтены ориентировочно (с учётом дороги, разговоров, обустройства и отдыха). Второй пакет записан и проверен. Не отвечать за Рина, не начинать встречу в регистрационной конторе без решения игрока."
+        },
+        "mode": "social",
+        "resource_keys": {
+          "rin": [
+            "hp",
+            "focus",
+            "luck",
+            "personal_money_cp",
+            "heroic",
+            "unusual_metabolism"
+          ]
+        },
+        "thread_ids": [
+          "T003",
+          "T002",
+          "T004"
+        ]
+      }
+    }
+  ]
+}
