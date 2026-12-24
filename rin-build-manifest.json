@@ -3,8 +3,8 @@
   "version": 30,
   "engine_version": "30.7.1",
   "rules_version": "dnd-2024-2026-10",
-  "source_state_revision": 1,
-  "source_state_sha256": "bf8bd1f85817996db5961dd8c658c028f7c87a7632fd53f75a98812a013139e9",
+  "source_state_revision": 2,
+  "source_state_sha256": "5e36168e5332e41d40c6e854045b73696fe9f27902ad8fa9b5aad26236c76be1",
   "sources": {
     "core/battlefield.js": "234d89d47f4d27712b54e507fafd4b319586557a3214277ec7e56cf4720a8ab7",
     "core/capabilities.js": "922b27d465afeda597f8410eed34c65501c59df942542b9ea5b02aed4746759d",
@@ -28,8 +28,8 @@
     "config/combat_profiles.json": "91e59d5e10e910a12a82dd9ae089333ac764f3f49317fb7285f81f99802fb287",
     "encounters/caravan_ambush_training.json": "e0855a32f8401b0ad1307e29eb2a428ffed46dcb9113ba504e4a6c0b1be9d714"
   },
-  "bundle_sha256": "82d503900ef7a4cc7dcc92a2077c89410937a5f0ae54fee05a9dd52ba29bff9a",
-  "bytes": 1010721,
+  "bundle_sha256": "891493587f3f3948ad2191ab7952eb716080295f3bda11b0959e0ee762c6b4c2",
+  "bytes": 1010725,
   "art_mode": "scene",
   "art_assets": [
     "backgrounds.forest",

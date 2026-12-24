@@ -4,9 +4,9 @@
   "campaign_id": "rin-veir",
   "title": "Рин Вейр",
   "source": "state/_campaign-state.json",
-  "source_state_revision": 1,
-  "source_clock": 0,
-  "source_state_sha256": "bf8bd1f85817996db5961dd8c658c028f7c87a7632fd53f75a98812a013139e9",
+  "source_state_revision": 2,
+  "source_clock": 86400,
+  "source_state_sha256": "5e36168e5332e41d40c6e854045b73696fe9f27902ad8fa9b5aad26236c76be1",
   "is_canonical": false,
   "characters": {
     "rin": {
@@ -15,27 +15,27 @@
       "ac_description": "16",
       "speed": "40 фт",
       "resources": {
-        "hp": {
-          "current": 31,
-          "max": 31
-        },
-        "focus": {
-          "current": 0,
-          "max": 3
-        },
         "arrows": {
           "current": 20,
           "max": 20
         },
-        "luck": {
-          "current": 2,
-          "max": 2
+        "focus": {
+          "current": 3,
+          "max": 3
         },
         "heroic": {
           "current": 1,
           "max": 1
         },
-        "personal_money_cp": 18289,
+        "hp": {
+          "current": 31,
+          "max": 31
+        },
+        "luck": {
+          "current": 2,
+          "max": 2
+        },
+        "personal_money_cp": 19489,
         "unusual_metabolism": {
           "current": 1,
           "max": 1
@@ -43,309 +43,309 @@
       },
       "inventory": [
         {
-          "id": "cherta",
-          "name": "«Черта» (короткий меч)",
-          "quantity": 1,
-          "description": "Основное оружие, Vex",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "daggers",
-          "name": "Кинжалы",
-          "quantity": 4,
-          "description": "Один может применять Nick",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "shortbow",
-          "name": "Короткий лук",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
           "id": "arrows",
-          "name": "Стрелы",
-          "quantity": 20,
           "description": "В рабочем колчане; не смешивать с найденными до перекладки",
+          "name": "Стрелы",
+          "origin": "канон кампании",
+          "quantity": 20,
           "status": "при себе",
-          "origin": "канон кампании",
           "combat_available": true
-        },
-        {
-          "id": "quiver",
-          "name": "Колчан",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "thieves_tools",
-          "name": "Воровские инструменты",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "burglars_pack",
-          "name": "Набор взломщика",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "pouches",
-          "name": "Поясные сумки",
-          "quantity": 2,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "clothes",
-          "name": "Дорожная одежда и серое пальто",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "bedroll",
-          "name": "Постельные принадлежности",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "game_set",
-          "name": "Игровой набор",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "monastery_documents",
-          "name": "Документы Последнего Света",
-          "quantity": 1,
-          "description": "Похищены при уходе; часть содержания неизвестна",
-          "status": "скрыто при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "edric_letter",
-          "name": "Письмо Эдрика для Сайрена",
-          "quantity": 1,
-          "description": "Прочитано вместе с Сайреном",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "edric_plate",
-          "name": "Контактная пластинка Эдрика",
-          "quantity": 1,
-          "description": "Контакт Остен Рей, пароль о книге без последней страницы",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "circle_vii",
-          "name": "Жетон VII",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "circle_orders",
-          "name": "Записка с приказом Разомкнутого Круга",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "horse",
-          "name": "Верховая лошадь",
-          "quantity": 1,
-          "description": "Оставлена в Сером Броде на конюшне; местоположение подлежит сверке",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "saddle",
-          "name": "Верховое седло",
-          "quantity": 1,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "saddlebags",
-          "name": "Седельные сумки",
-          "quantity": 1,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "food_wraps",
-          "name": "Сухие дорожные свёртки",
-          "quantity": 2,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "rope",
-          "name": "Тонкая верёвка",
-          "quantity": 1,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "blank_tokens",
-          "name": "Жетоны без номера",
-          "quantity": 3,
-          "description": "На лошади",
-          "status": "конюшня Серого Брода",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "route_map",
-          "name": "Карта Серый Брод — Вейлхольм",
-          "quantity": 1,
-          "description": "Отмечена старая обсерватория и «VII — активен»",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "circle_notebook",
-          "name": "Записная книжка Разомкнутого Круга",
-          "quantity": 1,
-          "description": "",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "sealed_cylinder",
-          "name": "Запечатанный металлический цилиндр",
-          "quantity": 1,
-          "description": "Не вскрыт",
-          "status": "при себе",
-          "origin": "канон кампании",
-          "combat_available": true
-        },
-        {
-          "id": "unclear_flasks",
-          "name": "Флаконы мутной жидкости",
-          "quantity": 3,
-          "description": "2 у Мары; 1 в седельной сумке",
-          "status": "частично у Мары",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "needle_case",
-          "name": "Футляр с тремя иглами",
-          "quantity": 1,
-          "description": "Возможно опасное содержимое",
-          "status": "у Мары",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "thin_pick",
-          "name": "Тонкая металлическая отмычка",
-          "quantity": 1,
-          "description": "Найдена у Лорена",
-          "status": "у Мары",
-          "origin": "канон кампании",
-          "combat_available": false
-        },
-        {
-          "id": "bandit_sabers",
-          "name": "Трофейные сабли",
-          "quantity": 3,
-          "description": "С пяти дорожных разбойников",
-          "status": "караванная повозка",
-          "origin": "засада на дороге",
-          "combat_available": false
-        },
-        {
-          "id": "bandit_bows",
-          "name": "Трофейные короткие луки",
-          "quantity": 2,
-          "description": "С дорожных разбойников",
-          "status": "караванная повозка",
-          "origin": "засада на дороге",
-          "combat_available": false
         },
         {
           "id": "bandit_armors",
-          "name": "Поношенные кожаные доспехи",
-          "quantity": 5,
           "description": "С дорожных разбойников",
-          "status": "караванная повозка",
+          "name": "Поношенные кожаные доспехи",
           "origin": "засада на дороге",
+          "quantity": 5,
+          "status": "караванная повозка",
           "combat_available": false
         },
         {
           "id": "bandit_arrows",
-          "name": "Трофейные стрелы",
-          "quantity": 32,
           "description": "Ещё не зачислены в личный колчан",
-          "status": "караванная повозка",
+          "name": "Трофейные стрелы",
           "origin": "засада на дороге",
+          "quantity": 32,
+          "status": "караванная повозка",
           "combat_available": false
         },
         {
-          "id": "bandit_quivers",
-          "name": "Трофейные колчаны",
-          "quantity": 2,
+          "id": "bandit_bows",
           "description": "С дорожных разбойников",
-          "status": "караванная повозка",
+          "name": "Трофейные короткие луки",
           "origin": "засада на дороге",
+          "quantity": 2,
+          "status": "караванная повозка",
           "combat_available": false
         },
         {
           "id": "bandit_pouches",
-          "name": "Трофейные кошели",
-          "quantity": 5,
           "description": "Монеты учтены в личном кошельке",
-          "status": "караванная повозка",
+          "name": "Трофейные кошели",
           "origin": "засада на дороге",
+          "quantity": 5,
+          "status": "караванная повозка",
+          "combat_available": false
+        },
+        {
+          "id": "bandit_quivers",
+          "description": "С дорожных разбойников",
+          "name": "Трофейные колчаны",
+          "origin": "засада на дороге",
+          "quantity": 2,
+          "status": "караванная повозка",
+          "combat_available": false
+        },
+        {
+          "id": "bandit_sabers",
+          "description": "С пяти дорожных разбойников",
+          "name": "Трофейные сабли",
+          "origin": "засада на дороге",
+          "quantity": 3,
+          "status": "караванная повозка",
+          "combat_available": false
+        },
+        {
+          "id": "bedroll",
+          "description": "",
+          "name": "Постельные принадлежности",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "blank_tokens",
+          "description": "На лошади",
+          "name": "Жетоны без номера",
+          "origin": "канон кампании",
+          "quantity": 3,
+          "status": "конюшня Серого Брода",
+          "combat_available": false
+        },
+        {
+          "id": "burglars_pack",
+          "description": "",
+          "name": "Набор взломщика",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "cherta",
+          "description": "Основное оружие, Vex",
+          "name": "«Черта» (короткий меч)",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "circle_notebook",
+          "description": "",
+          "name": "Записная книжка Разомкнутого Круга",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "circle_orders",
+          "description": "",
+          "name": "Записка с приказом Разомкнутого Круга",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "circle_vii",
+          "description": "",
+          "name": "Жетон VII",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "clothes",
+          "description": "",
+          "name": "Дорожная одежда и серое пальто",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "daggers",
+          "description": "Один может применять Nick",
+          "name": "Кинжалы",
+          "origin": "канон кампании",
+          "quantity": 4,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "edric_letter",
+          "description": "Прочитано вместе с Сайреном",
+          "name": "Письмо Эдрика для Сайрена",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "edric_plate",
+          "description": "Контакт Остен Рей, пароль о книге без последней страницы",
+          "name": "Контактная пластинка Эдрика",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "food_wraps",
+          "description": "На лошади",
+          "name": "Сухие дорожные свёртки",
+          "origin": "канон кампании",
+          "quantity": 2,
+          "status": "конюшня Серого Брода",
+          "combat_available": false
+        },
+        {
+          "id": "game_set",
+          "description": "",
+          "name": "Игровой набор",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "horse",
+          "description": "Оставлена в Сером Броде на конюшне; местоположение подлежит сверке",
+          "name": "Верховая лошадь",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода",
+          "combat_available": false
+        },
+        {
+          "id": "monastery_documents",
+          "description": "Похищены при уходе; часть содержания неизвестна",
+          "name": "Документы Последнего Света",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "скрыто при себе",
+          "combat_available": true
+        },
+        {
+          "id": "needle_case",
+          "description": "Возможно опасное содержимое",
+          "name": "Футляр с тремя иглами",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "у Мары",
+          "combat_available": false
+        },
+        {
+          "id": "pouches",
+          "description": "",
+          "name": "Поясные сумки",
+          "origin": "канон кампании",
+          "quantity": 2,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "quiver",
+          "description": "",
+          "name": "Колчан",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "rope",
+          "description": "На лошади",
+          "name": "Тонкая верёвка",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода",
+          "combat_available": false
+        },
+        {
+          "id": "route_map",
+          "description": "Отмечена старая обсерватория и «VII — активен»",
+          "name": "Карта Серый Брод — Вейлхольм",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "saddle",
+          "description": "На лошади",
+          "name": "Верховое седло",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода",
+          "combat_available": false
+        },
+        {
+          "id": "saddlebags",
+          "description": "На лошади",
+          "name": "Седельные сумки",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "конюшня Серого Брода",
+          "combat_available": false
+        },
+        {
+          "id": "sealed_cylinder",
+          "description": "Не вскрыт",
+          "name": "Запечатанный металлический цилиндр",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "shortbow",
+          "description": "",
+          "name": "Короткий лук",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "thieves_tools",
+          "description": "",
+          "name": "Воровские инструменты",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "при себе",
+          "combat_available": true
+        },
+        {
+          "id": "thin_pick",
+          "description": "Найдена у Лорена",
+          "name": "Тонкая металлическая отмычка",
+          "origin": "канон кампании",
+          "quantity": 1,
+          "status": "у Мары",
+          "combat_available": false
+        },
+        {
+          "id": "unclear_flasks",
+          "description": "2 у Мары; 1 в седельной сумке",
+          "name": "Флаконы мутной жидкости",
+          "origin": "канон кампании",
+          "quantity": 3,
+          "status": "частично у Мары",
           "combat_available": false
         }
       ],
