@@ -13,6 +13,10 @@
       "payload_sha256": "566808a34536d0bcd6f2576c962113db21d00a6513a7ebb3a857621253f2b133",
       "revision": 5
     },
+    "RIN-INHERITANCE-RIGHTS-RESTORED": {
+      "payload_sha256": "8c023e5d1ad96190c4617b9b0169aec6f04aa726bb809351eaafbbcaaf1a6199",
+      "revision": 6
+    },
     "RIN-LEVEL5-MONK4-SKULKER": {
       "payload_sha256": "915f6fc677357b3e705151fd8ad1ed4b37edcadd3d54a33e3733caaa0ed5f4a9",
       "revision": 4
@@ -147,7 +151,7 @@
         "speed": "40 фт",
         "total_level": 5
       },
-      "goal": "Проверить спорный отказ от наследства с Элирой, Оли, Освином, Хальтом и Тавином; затем самостоятельно решить дальнейшие действия. Расследование Изнанки и встреча с Сайреном остаются открытыми.",
+      "goal": "Права Элиры и Оли на дом подтверждены. Следующее действие выбирает игрок; расследование Изнанки и встреча с Сайреном, возможная награда за разбойников остаются открытыми.",
       "inventory": [
         "cherta",
         "daggers",
@@ -424,7 +428,7 @@
           "status": "частично у Мары"
         }
       },
-      "location": "Вейлхольм, дом Корвина Венна, свободная комната первого этажа",
+      "location": "Вейлхольм, регистрационная контора неподалёку от торговой площади",
       "name": "Рин Вейр",
       "relationships": {},
       "resources": {
@@ -465,7 +469,7 @@
           "status": "partial"
         }
       },
-      "state": "Невредим, длительный отдых завершён, все восстанавливаемые ресурсы полны; Освин зовёт завтракать."
+      "state": "Невредим, восстановленные утром ресурсы не расходовались; наследственные права Веннов восстановлены."
     }
   },
   "commit_history": [
@@ -493,6 +497,11 @@
       "event_id": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
       "revision": 5,
       "summary": "Сыграно: Хальт показал оспоренный отказ от наследства, Элира отрицает подпись; Тавин сообщил о доставившем его человеке со шрамом над левой бровью, ранее замеченном среди писарей регистрационной конторы. Стороны договорились утром проверить бумаги и попытаться опознать его. Освин дал временный ночлег Веннам и Рину. Рин проверил, что дети устроились, переночевал внизу; спокойная ночь, полный длительный отдых. Утром Освин спросил, проснулся ли Рин, завтрак готов. Время учтено ориентировочно, исход наследственного спора не установлен."
+    },
+    {
+      "event_id": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "revision": 6,
+      "summary": "Сыграно: проверка подложного отказа у регистратора; права Элиры и Оли подтверждены, сделка расторгнута, Освин получил документ на возврат 240 зм. Подделками займётся стража. Элира обращается к Рину: «Рин… Мы дома.» Третий пакет летописи записан и проверен (30 игровых ответов)."
     }
   ],
   "event_unique_keys": {},
@@ -714,7 +723,13 @@
       ],
       "source_event": "RIN-ESTATE-HALT-OFFICE",
       "status": "canonical",
-      "temporal_status": "current",
+      "superseded_by": [
+        "K032",
+        "K033"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Право собственности установлено, сделка расторгнута.",
+      "valid_to_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
       "visibility": "party"
     },
     "K020": {
@@ -758,7 +773,13 @@
       ],
       "source_event": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
       "status": "canonical",
-      "temporal_status": "current",
+      "superseded_by": [
+        "K030",
+        "K031"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Проверка спорного отказа выявила несоответствие и вероятную подделку распоряжения.",
+      "valid_to_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
       "visibility": "party"
     },
     "K024": {
@@ -769,7 +790,12 @@
       ],
       "source_event": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
       "status": "canonical",
-      "temporal_status": "current",
+      "superseded_by": [
+        "K029"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Личность посыльного установлена.",
+      "valid_to_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
       "visibility": "party"
     },
     "K025": {
@@ -780,7 +806,14 @@
       ],
       "source_event": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
       "status": "canonical",
-      "temporal_status": "current",
+      "superseded_by": [
+        "K029",
+        "K030",
+        "K033"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Проверка состоялась.",
+      "valid_to_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
       "visibility": "party"
     },
     "K026": {
@@ -791,7 +824,13 @@
       ],
       "source_event": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
       "status": "canonical",
-      "temporal_status": "current",
+      "superseded_by": [
+        "K033",
+        "K034"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Временное соглашение изменилось после подтверждения прав Веннов.",
+      "valid_to_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
       "visibility": "party"
     },
     "K027": {
@@ -801,6 +840,122 @@
         "rin"
       ],
       "source_event": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
+      "status": "canonical",
+      "superseded_by": [
+        "K028",
+        "K035"
+      ],
+      "temporal_status": "historical",
+      "transition_reason": "Утренний завтрак и дальнейший сбор уже состоялись.",
+      "valid_to_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "visibility": "party"
+    },
+    "K028": {
+      "fact": "Освин Керр — столяр, родом из поселения западнее Вейлхольма. По его рассказу, двенадцать лет работал в чужой мастерской, копил на собственное дело. Дом привлёк возможностью устроить мастерскую внизу и жильё наверху.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K029": {
+      "fact": "Тавин опознал писаря со шрамом над левой бровью как доставившего отказ: Рейнар Весс. Рейнар подтвердил доставку и сообщил, что действовал по распоряжению старшего регистратора Меррика. Сам документы не заверяет.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K030": {
+      "fact": "Рейнар сверил номер 418 на отказе с регистрационной книгой: там значится договор аренды торгового помещения, не относящийся к наследству Веннов. Отказ под этим номером не зарегистрирован.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K031": {
+      "fact": "Меррик отрицает, что давал распоряжение доставить отказ; подпись на предъявленном распоряжении не его. По всей видимости, подделаны и отказ, и распоряжение. Автор подделок неизвестен.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K032": {
+      "fact": "Хальт представил расписку о внесении 240 зм Освина на хранение в городскую казну. Меррик подтвердил, что вся сумма сохранена, выплат не было. Освин получил документ на возврат всей суммы; фактическая выдача монет пока не сыграна.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K033": {
+      "fact": "Меррик подтвердил: завещание Корвина Венна подлинное и зарегистрировано, иных претендентов нет. Элира и Оли имеют право на дом. Сделка с Освином расторгнута с согласия сторон; Элира получила заверенное подтверждение права на дом от своего имени и имени младшего брата.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K034": {
+      "fact": "После подтверждения наследства Элира предложила Освину пока остаться в доме, чтобы он не оказался на улице; тот поблагодарил и сказал, что понадобится несколько дней для переезда.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K035": {
+      "fact": "За завтраком Оли сказал, что теперь хочет стать монахом, как Рин, и пошутил, что будет защищать другой город. Это детское желание, не установленный выбор жизненного пути.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K036": {
+      "fact": "Меррик заявил, что поддельными документами займётся городская стража; все необходимые свидетельства есть. Виновный и дальнейший исход расследования неизвестны.",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "status": "canonical",
+      "temporal_status": "current",
+      "visibility": "party"
+    },
+    "K037": {
+      "fact": "После проверки завещания Оли обнял сестру и обрадовался, что у него будет своя комната. Элира со слезами на глазах повернулась к Рину и сказала: «Рин… Мы дома.»",
+      "hidden_from_party": false,
+      "known_by": [
+        "rin"
+      ],
+      "source_event": "RIN-INHERITANCE-RIGHTS-RESTORED",
       "status": "canonical",
       "temporal_status": "current",
       "visibility": "party"
@@ -1050,6 +1205,186 @@
           "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
           "state": "knows"
         }
+      },
+      "K028": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K029": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:loren_halt": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:reynar_vess": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:tavin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K030": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:loren_halt": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:reynar_vess": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:tavin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K031": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:loren_halt": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:merrick": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:reynar_vess": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K032": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:loren_halt": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:merrick": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K033": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:loren_halt": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:merrick": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K034": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K035": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K036": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:loren_halt": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:merrick": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
+      },
+      "K037": {
+        "npc:elira": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oli": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        },
+        "npc:oswin": {
+          "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+          "state": "knows"
+        }
       }
     },
     "branches": {
@@ -1110,7 +1445,8 @@
           "npc:oswin",
           "npc:loren_halt",
           "npc:tavin",
-          "npc:registry_messenger"
+          "npc:reynar_vess",
+          "npc:merrick"
         ],
         "knowledge_ids": [
           "K004",
@@ -1124,9 +1460,19 @@
           "K024",
           "K025",
           "K026",
-          "K027"
+          "K027",
+          "K028",
+          "K029",
+          "K030",
+          "K031",
+          "K032",
+          "K033",
+          "K034",
+          "K035",
+          "K036",
+          "K037"
         ],
-        "status": "active",
+        "status": "resolved",
         "title": "Наследство Веннов"
       },
       "BR-MONASTERY": {
@@ -1142,7 +1488,7 @@
       }
     },
     "campaign_id": "rin-veir",
-    "graph_revision": 4,
+    "graph_revision": 5,
     "policy": {
       "do_not_infer_unseen_information": true,
       "knowledge_requires_source": true,
@@ -1185,7 +1531,7 @@
         "name": "Эдрик Маррен"
       },
       "npc:elira": {
-        "description": "19 лет, оспаривает подпись под отказом от наследства; переночевала с Оли в комнате на втором этаже дома Корвина.",
+        "description": "19 лет. Право на дом Корвина для неё и младшего брата подтверждено; предложила Освину временно остаться. Благодарна Рину.",
         "kind": "npc",
         "name": "Элира Венн"
       },
@@ -1205,7 +1551,7 @@
         "name": "Харрен Досс"
       },
       "npc:loren_halt": {
-        "description": "Посредник в имущественных сделках, контора на улице Медников. Подпись и печать на письме Веннам и договоре продажи. Мотивы и полномочия не установлены.",
+        "description": "Посредник в имущественных сделках, контора на улице Медников. Предоставил спорный отказ и расписку о внесении средств Освина в казну, участвовал в проверке. Виновность в подделке не установлена.",
         "kind": "npc",
         "name": "Лорен Хальт"
       },
@@ -1214,20 +1560,30 @@
         "kind": "npc",
         "name": "Мара Элден"
       },
+      "npc:merrick": {
+        "description": "Старший регистратор Вейлхольма; проверил спорные бумаги и казну, восстановил права Веннов и оформил возврат средств Освину.",
+        "kind": "npc",
+        "name": "Меррик"
+      },
       "npc:oli": {
-        "description": "7 лет, брат Элиры; переночевал с сестрой в предложенной Освином комнате.",
+        "description": "7 лет, брат Элиры; право на дом подтверждено, радуется своей комнате. Восхищается Рином.",
         "kind": "npc",
         "name": "Оли"
       },
       "npc:oswin": {
-        "description": "Претендент на дом Корвина, предъявил договор на 240 зм; согласился выяснить спор и предоставил Веннам и Рину временный ночлег, позвал завтракать.",
+        "description": "Столяр, бывший покупатель дома Корвина за 240 зм. Предоставлял Веннам и Рину ночлег. Получил документ на возврат всей суммы; Элира предложила остаться на несколько дней до переезда.",
         "kind": "npc",
         "name": "Освин Керр"
       },
       "npc:registry_messenger": {
-        "description": "Согласно показаниям Тавина, принёс отказ, ранее замечен среди писарей регистрационной конторы. Имя, должность и возможная причастность не установлены.",
+        "description": "Историческая метка посыльного со шрамом, опознан как npc:reynar_vess, не отдельное лицо.",
         "kind": "npc",
-        "name": "Неустановленный посыльный со шрамом над левой бровью"
+        "name": "Первоначальная метка Рейнара Весса"
+      },
+      "npc:reynar_vess": {
+        "description": "Писарь регистрационной конторы, шрам над левой бровью. Опознан Тавином, подтвердил доставку отказа, ссылается на распоряжение Меррика. Причастность к подделке не установлена.",
+        "kind": "npc",
+        "name": "Рейнар Весс"
       },
       "npc:sayren": {
         "description": "Уже направляется отдельно в Вейлхольм; условлена встреча в «Медном колоколе».",
@@ -1235,7 +1591,7 @@
         "name": "Сайрен"
       },
       "npc:tavin": {
-        "description": "Помощник Лорена Хальта, около 20 лет, живёт над пекарней рядом с конторой на улице Медников; по его показанию, принял спорный отказ и может опознать доставившего его человека.",
+        "description": "Помощник Хальта, около 20 лет, живёт над пекарней рядом с конторой на улице Медников; опознал Рейнара Весса.",
         "kind": "npc",
         "name": "Тавин"
       },
@@ -1269,7 +1625,7 @@
     }
   },
   "party": {
-    "location": "Вейлхольм, дом Корвина Венна",
+    "location": "Вейлхольм, регистрационная контора неподалёку от торговой площади",
     "members": [
       "rin"
     ]
@@ -1343,6 +1699,11 @@
       "id": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
       "summary": "Сыграно: Хальт показал оспоренный отказ от наследства, Элира отрицает подпись; Тавин сообщил о доставившем его человеке со шрамом над левой бровью, ранее замеченном среди писарей регистрационной конторы. Стороны договорились утром проверить бумаги и попытаться опознать его. Освин дал временный ночлег Веннам и Рину. Рин проверил, что дети устроились, переночевал внизу; спокойная ночь, полный длительный отдых. Утром Освин спросил, проснулся ли Рин, завтрак готов. Время учтено ориентировочно, исход наследственного спора не установлен.",
       "visibility": "party"
+    },
+    {
+      "id": "RIN-INHERITANCE-RIGHTS-RESTORED",
+      "summary": "Сыграно: проверка подложного отказа у регистратора; права Элиры и Оли подтверждены, сделка расторгнута, Освин получил документ на возврат 240 зм. Подделками займётся стража. Элира обращается к Рину: «Рин… Мы дома.» Третий пакет летописи записан и проверен (30 игровых ответов).",
+      "visibility": "party"
     }
   ],
   "relationships": {
@@ -1355,15 +1716,17 @@
       "dynamics": [
         "забота об Оли"
       ],
-      "emotional_stage": "Доверие и благодарность, добровольное приглашение остановиться",
+      "emotional_stage": "Доверие и благодарность, облегчение после восстановления наследства",
       "evidence": [
         "K004",
         "K005",
         "K010",
         "K015",
-        "K026"
+        "K026",
+        "K033",
+        "K037"
       ],
-      "formal_status": "Бывшие попутчики; приглашение в дом при подтверждении наследства",
+      "formal_status": "Бывшие попутчики; приглашение в дом при наличии свободной комнаты",
       "kind": "acquaintance",
       "label": "Рин — Элира",
       "pace": "естественный",
@@ -1371,7 +1734,7 @@
         "rin",
         "npc:elira"
       ],
-      "player_summary": "Элира предложила Рину комнату, если с наследством всё получится и будет свободное место. Рин согласился, затем сопроводил её и Оли к дому. Романтика не установлена.",
+      "player_summary": "Элира предложила Рину комнату при подтверждении наследства и наличии места; Рин согласился принять предложение. Он помог разрешить спор. Элира, получив подтверждение права на дом, со слезами сказала: «Рин… Мы дома.» Романтика не установлена. Дальнейшее размещение не сыграно.",
       "status": "active",
       "visibility": "party"
     },
@@ -1390,7 +1753,9 @@
         "K010",
         "K018",
         "K022",
-        "K026"
+        "K026",
+        "K035",
+        "K037"
       ],
       "formal_status": "Старший защитник и юный попутчик",
       "kind": "friendship",
@@ -1400,7 +1765,7 @@
         "rin",
         "npc:oli"
       ],
-      "player_summary": "Рин поделился страхом и похвалил Оли за то, что он не оставил сестру; Оли рад совместному завтраку и предложил Рину пожить у них.",
+      "player_summary": "Рин поделился страхом и похвалил Оли за защиту сестры. Оли рад компании Рина, предложил пожить у них; за завтраком заявил, что хочет стать монахом, как Рин. Радуется своей комнате после подтверждения наследства.",
       "status": "active",
       "visibility": "party"
     },
@@ -1419,9 +1784,12 @@
         "K019",
         "K021",
         "K026",
-        "K027"
+        "K027",
+        "K028",
+        "K032",
+        "K034"
       ],
-      "formal_status": "Временное гостеприимство и сотрудничество по спору о доме",
+      "formal_status": "Сотрудничество по урегулированному спору, доброжелательное знакомство",
       "kind": "acquaintance",
       "label": "Рин — Освин",
       "pace": "первые совместные действия",
@@ -1429,7 +1797,7 @@
         "rin",
         "npc:oswin"
       ],
-      "player_summary": "Рин признал, что Освин заплатил за дом, и предложил разобраться вместе. Освин предложил жильё до выяснения права собственности, пригласил завтракать.",
+      "player_summary": "Освин помог с ночлегом и сотрудничал с Веннами и Рином при проверке документов. Продажа расторгнута, выдан документ на возврат средств. Элира предложила Освину временно остаться до переезда.",
       "status": "active",
       "visibility": "party"
     },
@@ -1458,20 +1826,23 @@
   },
   "scene_context": {
     "fact_ids": [
-      "K023",
-      "K024",
-      "K025",
-      "K026",
-      "K027",
+      "K029",
+      "K030",
+      "K031",
+      "K032",
+      "K033",
+      "K034",
+      "K036",
+      "K037",
       "K008"
     ],
     "handoff": {
-      "last_narrative_excerpt": "— Рин, вы уже проснулись? Завтрак готов.",
-      "last_player_input": "Да, пока оставлять Галиру и Олю без присмотра я не собираюсь. Спасибо за понимание. Мы идем в дом, устраиваемся на ночлег. Я еще раз проверяю, хорошо ли устроились Элира и Оли. Говорю, что пусть не переживают, со всем разберемся. И отправляюсь в предложенную комнату. Устраиваю себе там место для ночлега и спим. Если за ночь никаких событий не происходит, то наступает утро",
-      "open_question": "Освин стучит в дверь комнаты и зовёт Рина завтракать. Длительный отдых уже завершён; игрок ещё не ответил и не отправился в регистрационную контору.",
-      "player_intent": "Не оставлять Элиру и Оли без присмотра, выяснить обстоятельства наследства; утреннее действие ещё не выбрано.",
-      "source": "Сыгранный чат; «Рин Вейр — летопись.txt», второй пакет 10 игровых ответов, всего 20.",
-      "source_note": "Монах 4 / Разбойник 1, общий уровень 5, Скрытник уже применён. Переход через вечер к утру санкционирован игроком, 9 часов учтены ориентировочно (с учётом дороги, разговоров, обустройства и отдыха). Второй пакет записан и проверен. Не отвечать за Рина, не начинать встречу в регистрационной конторе без решения игрока."
+      "last_narrative_excerpt": "— Рин… Мы дома.",
+      "last_player_input": "Хорошо, дожидаемся результатов проверки документов и денег Освина.",
+      "open_question": "Элира обращается к Рину после восстановления прав на дом. Рин ещё не ответил и не покинул регистрационную контору.",
+      "player_intent": "Дождаться результатов проверки документов и денег Освина; следующее действие не выбрано.",
+      "source": "Сыгранный чат; «Рин Вейр — летопись.txt», третий пакет 10 игровых ответов, всего 30.",
+      "source_note": "Права Веннов подтверждены, документ на возврат 240 зм Освину выдан; деньги на руки ещё не получены. Подделками займётся стража, виновный неизвестен. Время учтено ориентировочно: 150 минут с утра, включая явно сыгранные полтора часа проверки. Не отвечать за Рина и не продвигать время без его решения."
     },
     "mode": "social",
     "resource_keys": {
@@ -1491,7 +1862,7 @@
     ]
   },
   "schema_version": 2,
-  "state_revision": 5,
+  "state_revision": 6,
   "threads": {
     "T001": {
       "pressure": "не установлен",
@@ -1508,9 +1879,9 @@
       "visibility": "party"
     },
     "T003": {
-      "pressure": "Проверка спорного отказа и сделки; временный мирный ночлег, срочность угрозы не установлена",
-      "status": "active",
-      "summary": "Хальт показал спорный отказ от наследства за два дня до продажи дома Освину; Элира отрицает подпись. Тавин сообщил о посыльном со шрамом над левой бровью, которого видел среди писарей регистрационной конторы. Утром условлено проверить документы и опознать доставившего отказ. Освин дал Веннам и Рину временный ночлег; право собственности не установлено.",
+      "pressure": "Наследственный спор урегулирован; расследование подделок передано компетенции стражи, исход неизвестен.",
+      "status": "resolved",
+      "summary": "Подложный отказ выявлен в регистрационной конторе. Меррик подтвердил подлинность завещания и права Элиры и Оли, расторг продажу по согласию сторон. Все 240 зм Освина сохранены в казне, ему выдан документ на возврат, фактическое получение денег не сыграно. Элира предложила ему временно остаться на несколько дней для переезда. Подделками займётся городская стража, виновный не установлен.",
       "title": "Наследство Элиры Венн",
       "visibility": "party"
     },
@@ -1524,8 +1895,8 @@
   },
   "world": {
     "current_region": "Вейлхольм, старый квартал",
-    "current_scene": "Утро в доме Корвина Венна, Вейлхольм; Рин в предложенной комнате первого этажа после длительного отдыха, Освин стучит в дверь и зовёт завтракать.",
-    "date_label": "Утро дня после прибытия в Вейлхольм (календарная дата мира неизвестна)",
+    "current_scene": "Регистрационная контора Вейлхольма. Меррик подтвердил наследство Веннов, расторг сделку и выдал Освину разрешение на возврат 240 зм. Элира со слезами говорит Рину: «Рин… Мы дома.»",
+    "date_label": "День после прибытия в Вейлхольм (календарная дата мира неизвестна)",
     "scene_knowledge_branches": [
       "BR-INHERITANCE",
       "BR-CIRCLE"
@@ -1533,15 +1904,21 @@
     "scene_knowledge_notice": "Секреты GM доступны в репозитории с маркировкой [СПОЙЛЕРЫ], но не знания Рина.",
     "scene_participants": [
       "rin",
-      "npc:oswin"
+      "npc:elira",
+      "npc:oli",
+      "npc:oswin",
+      "npc:loren_halt",
+      "npc:tavin",
+      "npc:reynar_vess",
+      "npc:merrick"
     ],
-    "time_label": "Утро, после ночного отдыха (приблизительное время)",
+    "time_label": "Позднее утро, ближе к полудню (приблизительное время)",
     "timekeeping": {
       "anchor_event": "RIN-CARAVAN-AFTER-AMBUSH-BASELINE",
       "anchor_label": "Сцена у третьей повозки после засады",
       "elapsed_full_days_from_anchor": 1,
-      "elapsed_hours_from_anchor": 33,
-      "elapsed_seconds_from_anchor": 119700,
+      "elapsed_hours_from_anchor": 35,
+      "elapsed_seconds_from_anchor": 128700,
       "policy": "Время от этой сцены; прошлые дни не домысливать. Только advance_time."
     },
     "travel_event": {

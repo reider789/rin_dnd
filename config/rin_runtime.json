@@ -4,9 +4,9 @@
   "campaign_id": "rin-veir",
   "title": "Рин Вейр",
   "source": "state/_campaign-state.json",
-  "source_state_revision": 5,
-  "source_clock": 119700,
-  "source_state_sha256": "e65136ab9b5ff47d24a01cde1ff9a3d1bc6146d30736c9b6317877216437bc29",
+  "source_state_revision": 6,
+  "source_clock": 128700,
+  "source_state_sha256": "0438c3904522d36cf02ff799b14dd1ff407f6de3a52c97a18d98218222b4330e",
   "is_canonical": false,
   "characters": {
     "rin": {

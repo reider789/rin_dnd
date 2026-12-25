@@ -232,6 +232,186 @@
         "source": "RIN-HALT-WAIVER-TAVIN-FIRST-CITY-MORNING",
         "state": "knows"
       }
+    },
+    "K028": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K029": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:reynar_vess": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:tavin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K030": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:reynar_vess": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:tavin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K031": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:merrick": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:reynar_vess": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K032": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:merrick": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K033": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:merrick": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K034": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K035": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K036": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:loren_halt": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:merrick": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
+    },
+    "K037": {
+      "npc:elira": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oli": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      },
+      "npc:oswin": {
+        "source": "RIN-INHERITANCE-RIGHTS-RESTORED",
+        "state": "knows"
+      }
     }
   },
   "branches": {
@@ -292,7 +472,8 @@
         "npc:oswin",
         "npc:loren_halt",
         "npc:tavin",
-        "npc:registry_messenger"
+        "npc:reynar_vess",
+        "npc:merrick"
       ],
       "knowledge_ids": [
         "K004",
@@ -306,9 +487,19 @@
         "K024",
         "K025",
         "K026",
-        "K027"
+        "K027",
+        "K028",
+        "K029",
+        "K030",
+        "K031",
+        "K032",
+        "K033",
+        "K034",
+        "K035",
+        "K036",
+        "K037"
       ],
-      "status": "active",
+      "status": "resolved",
       "title": "Наследство Веннов"
     },
     "BR-MONASTERY": {
@@ -324,7 +515,7 @@
     }
   },
   "campaign_id": "rin-veir",
-  "graph_revision": 4,
+  "graph_revision": 5,
   "policy": {
     "do_not_infer_unseen_information": true,
     "knowledge_requires_source": true,
@@ -367,7 +558,7 @@
       "name": "Эдрик Маррен"
     },
     "npc:elira": {
-      "description": "19 лет, оспаривает подпись под отказом от наследства; переночевала с Оли в комнате на втором этаже дома Корвина.",
+      "description": "19 лет. Право на дом Корвина для неё и младшего брата подтверждено; предложила Освину временно остаться. Благодарна Рину.",
       "kind": "npc",
       "name": "Элира Венн"
     },
@@ -387,7 +578,7 @@
       "name": "Харрен Досс"
     },
     "npc:loren_halt": {
-      "description": "Посредник в имущественных сделках, контора на улице Медников. Подпись и печать на письме Веннам и договоре продажи. Мотивы и полномочия не установлены.",
+      "description": "Посредник в имущественных сделках, контора на улице Медников. Предоставил спорный отказ и расписку о внесении средств Освина в казну, участвовал в проверке. Виновность в подделке не установлена.",
       "kind": "npc",
       "name": "Лорен Хальт"
     },
@@ -396,20 +587,30 @@
       "kind": "npc",
       "name": "Мара Элден"
     },
+    "npc:merrick": {
+      "description": "Старший регистратор Вейлхольма; проверил спорные бумаги и казну, восстановил права Веннов и оформил возврат средств Освину.",
+      "kind": "npc",
+      "name": "Меррик"
+    },
     "npc:oli": {
-      "description": "7 лет, брат Элиры; переночевал с сестрой в предложенной Освином комнате.",
+      "description": "7 лет, брат Элиры; право на дом подтверждено, радуется своей комнате. Восхищается Рином.",
       "kind": "npc",
       "name": "Оли"
     },
     "npc:oswin": {
-      "description": "Претендент на дом Корвина, предъявил договор на 240 зм; согласился выяснить спор и предоставил Веннам и Рину временный ночлег, позвал завтракать.",
+      "description": "Столяр, бывший покупатель дома Корвина за 240 зм. Предоставлял Веннам и Рину ночлег. Получил документ на возврат всей суммы; Элира предложила остаться на несколько дней до переезда.",
       "kind": "npc",
       "name": "Освин Керр"
     },
     "npc:registry_messenger": {
-      "description": "Согласно показаниям Тавина, принёс отказ, ранее замечен среди писарей регистрационной конторы. Имя, должность и возможная причастность не установлены.",
+      "description": "Историческая метка посыльного со шрамом, опознан как npc:reynar_vess, не отдельное лицо.",
       "kind": "npc",
-      "name": "Неустановленный посыльный со шрамом над левой бровью"
+      "name": "Первоначальная метка Рейнара Весса"
+    },
+    "npc:reynar_vess": {
+      "description": "Писарь регистрационной конторы, шрам над левой бровью. Опознан Тавином, подтвердил доставку отказа, ссылается на распоряжение Меррика. Причастность к подделке не установлена.",
+      "kind": "npc",
+      "name": "Рейнар Весс"
     },
     "npc:sayren": {
       "description": "Уже направляется отдельно в Вейлхольм; условлена встреча в «Медном колоколе».",
@@ -417,7 +618,7 @@
       "name": "Сайрен"
     },
     "npc:tavin": {
-      "description": "Помощник Лорена Хальта, около 20 лет, живёт над пекарней рядом с конторой на улице Медников; по его показанию, принял спорный отказ и может опознать доставившего его человека.",
+      "description": "Помощник Хальта, около 20 лет, живёт над пекарней рядом с конторой на улице Медников; опознал Рейнара Весса.",
       "kind": "npc",
       "name": "Тавин"
     },
